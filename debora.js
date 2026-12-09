@@ -33,6 +33,12 @@ menuButton.closest('header').addEventListener('keydown', event => {
   }
 });
 const contactDialog = document.getElementById('contact-dialog');
+const ticketBrand = document.querySelector('.ticket-brand');
+ticketBrand?.addEventListener('click', () => {
+  const isExpanded = ticketBrand.getAttribute('aria-pressed') === 'true';
+  ticketBrand.setAttribute('aria-pressed', String(!isExpanded));
+});
+
 document.getElementById('contact-open').addEventListener('click', () => contactDialog.showModal());
 contactDialog.querySelector('.close-dialog').addEventListener('click', () => contactDialog.close());
 contactDialog.addEventListener('click', event => {

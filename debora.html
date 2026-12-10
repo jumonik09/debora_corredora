@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="debora.css?v=fotos-webp">
+    <link rel="stylesheet" href="debora.css?v=zoom-primeiro-lugar">
     <script src="debora.js?v=marca-roxa" defer></script>
 </head>
 
@@ -30,7 +30,11 @@
     </dialog>
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header class="header"><a class="brand" href="#inicio" aria-label="Débora Seixas, início">DS<span>DÉBORA<br>SEIXAS</span><i></i></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
-        <nav id="navigation" aria-label="Navegação principal"><a href="#sobre">Sobre mim</a><a href="#trajetoria">Minha trajetória</a><a href="#agenda">Minha próxima corrida</a><a href="#galeria">Nos bastidores</a><a class="nav-cta" href="#patrocinio">Vamos juntos <span>↗</span></a></nav>
+        <nav id="navigation" aria-label="Navegação principal">
+            <a href="#sobre">Sobre mim</a>
+            <a href="#trajetoria">Minha trajetória</a>
+            <a class="nav-cta" href="patrocinio.html">Patrocínio</a>
+        </nav>
     </header>
     <main id="conteudo" tabindex="-1">
         <section class="hero" id="inicio">
@@ -68,7 +72,10 @@
                 </div>
             </div>
             <div class="about-visual">
-                <video class="about-video" src="debora.mp4" width="2160" height="3840" playsinline controls preload="metadata" aria-label="Vídeo de apresentação de Débora Seixas"></video>
+                <video class="about-video" width="2160" height="3840" playsinline controls preload="metadata" poster="debora_video-capa.webp" aria-label="Vídeo de apresentação de Débora Seixas">
+                    <source src="debora.mp4" type="video/mp4">
+                    <source src="debora_video-web.mp4" type="video/mp4">
+                </video>
                 <button class="button about-trajectory about-video-play" type="button" hidden>
                     Aperte Play para ouvir o vídeo
                 </button>
@@ -578,7 +585,9 @@
         <section id="agenda" class="next-race section reveal">
             <div>
                 <h2 class="next-race-title">Meu próximo desafio<br>já tem <em>lugar aqui.</em></h2>
-                <p>Meu próximo grande desafio é a 12ª edição da La Misión Brasil, uma corrida de montanha em Passa Quatro, na região da Serra Fina.</p>
+                <p>De <strong>11 a 15 de agosto de 2027</strong>, Passa Quatro (MG) recebe a 12ª edição da La Misión Brasil. É nas montanhas da Serra Fina que vou encarar meu próximo desafio.</p>
+                <p class="next-race-sponsor">Busco marcas que queiram apoiar minha preparação e fazer parte dessa jornada, dos treinos à linha de chegada.<br>
+                    <strong>Vamos conversar sobre patrocínio?</strong></p>
                 <a class="button primary" href="https://wa.me/5531983794444" aria-label="Apoie meu próximo desafio pelo WhatsApp">
                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M20.5 11.8a8.5 8.5 0 0 1-12.4 7.6L4 20.5l1.1-4A8.5 8.5 0 1 1 20.5 11.8Z"/>
@@ -636,11 +645,11 @@
         </section>
         <section id="patrocinio" class="sponsorship section reveal">
             <div class="sponsor-top">
-                <p class="eyebrow">05 / JUNTOS, MAIS LONGE</p><a class="brand sponsor-brand" href="#inicio" aria-label="Débora Seixas, início">DS<span>DÉBORA<br>SEIXAS</span></a></div>
+                <p class="eyebrow">JUNTOS, MAIS LONGE</p><a class="brand sponsor-brand" href="#inicio" aria-label="Débora Seixas, início">DS<span>DÉBORA<br>SEIXAS</span></a></div>
             <h2>Na minha jornada,<br>conto com quem<br><em>acredita.</em></h2>
             <div class="sponsor-bottom">
                 <p><strong>Sua marca pode correr comigo.</strong> Apoie minha preparação e acompanhe minhas próximas provas, do asfalto às trilhas.</p><button class="button light" id="contact-open" aria-haspopup="dialog">Converse comigo sobre patrocínio</button></div>
-            <div class="partner-spaces"><span>Obrigada aos patrocinadores que correm comigo.</span><a class="partner-brand" href="https://mapin360.com/"><img src="mapin360-logo.png" alt="MAPIN 360º" width="300" height="102" loading="lazy"></a><span>SUA MARCA AQUI</span><span>SUA MARCA AQUI</span></div>
+            <div class="partner-spaces"><span>Obrigada a quem corre comigo.</span><a class="partner-brand" href="https://mapin360.com/"><img src="mapin360-logo.png" alt="MAPIN 360º" width="300" height="102" loading="lazy"></a></div>
         </section>
     </main>
     <footer class="site-footer">
@@ -662,7 +671,10 @@
         </div>
         <div class="footer-bottom">
             <small>© <span id="year">2026</span> Débora Seixas</small>
-            <a class="footer-credit" href="https://www.mapin360.com">Criado por <strong>MAPIN360</strong></a>
+            <div class="footer-meta-links">
+                <a class="footer-credit" href="https://www.mapin360.com">Criado por <strong>MAPIN360</strong></a>
+                <a class="footer-privacy" href="privacidade.html">Política de Privacidade</a>
+            </div>
             <a class="footer-top" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
         </div>
     </footer>

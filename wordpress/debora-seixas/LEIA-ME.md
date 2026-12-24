@@ -1,26 +1,32 @@
-# Site da Débora Seixas
+# Publicação de Débora Seixas
 
-## Arquivos
+## Instalar o tema 1.1.0
 
-- `index.html` contém a página inicial, a trajetória e a galeria.
-- `patrocinio.html` contém o slideshow, os canais de contato e a marca patrocinadora.
-- `privacidade.html` contém a Política de Privacidade.
-- `assets/css/site.css` reúne os estilos e os ajustes para celular, tablet e desktop.
-- `assets/js/inicio.js` controla o menu, a abertura e as interações da página inicial.
-- `assets/js/patrocinio.js` controla o slideshow.
-- `assets/midia/` contém os arquivos de imagem e vídeo usados pelas páginas.
+1. Faça uma cópia de segurança do site, inclusive do banco de dados. Anote o tema atual e teste primeiro em uma cópia. A ativação muda o site inteiro.
+2. No painel, abra Aparência → Temas → Adicionar tema → Enviar tema. Escolha **debora-seixas-tema.zip** sem descompactar. Instale e ative. O ZIP HTML serve para visualização independente.
+3. Se o limite de envio for menor que o ZIP, extraia o pacote pelo gerenciador da hospedagem em `wp-content/themes/`. Confirme que existe `wp-content/themes/debora-seixas/style.css` sem pasta duplicada. Guarde uma cópia da versão anterior fora da pasta pública antes de substituir arquivos.
+4. A página inicial já vem pronta. Para URLs próprias, crie duas páginas públicas sem senha e sem página mãe, com os slugs `patrocinio` e `privacidade`. Use páginas diferentes para a capa e o blog. Páginas existentes com esses slugs passam a exibir os modelos do tema. Sem essas páginas, os links usam `?debora_pagina=patrocinio` e `?debora_pagina=privacidade`. Nesse caso, o cache deve distinguir os parâmetros.
+5. Limpe o cache e confira em uma janela privada no celular e no computador. Se precisar voltar, reative o tema anterior e restaure sua cópia se houve substituição.
 
-## Onde editar as mídias
+## Conferência antes de divulgar
 
-- **Fotos de abertura**. Procure o comentário “Fotos da abertura” em `index.html`. Os arquivos ficam em `assets/midia/abertura/`.
-- **Foto de fundo da capa e do convite de patrocínio**. Em `assets/css/site.css`, procure as imagens `29_08_26.webp` e `corrida_cro.webp`.
-- **Vídeo de apresentação**. Procure “Vídeo de apresentação” em `index.html`. A versão incluída é `debora_video-web.mp4`. Para usar o vídeo original, coloque-o em `assets/midia/` e atualize o atributo `src` de `<source>`. O atributo `poster` define a capa.
-- **Fotos das provas**. Procure o nome da corrida em `index.html` e atualize o `src` e o texto `alt` da imagem correspondente.
-- **Vídeos da galeria**. Procure “Vídeos da galeria” em `index.html`. Atualize o `src` do vídeo, o `poster` e o link “Abrir o vídeo”.
-- **Fotos de Patrocínio**. Procure “Fotos do slideshow” em `patrocinio.html`. Use imagens horizontais de proporção 3:2 e preserve `hidden` nas fotos depois da primeira. O intervalo fica em `assets/js/patrocinio.js`.
-- **Logo da patrocinadora**. Procure “Logo e link da marca patrocinadora” em `patrocinio.html`. A mesma marca também aparece em `index.html`.
-- **E-mail**. Quando o endereço estiver disponível, substitua o botão desativado em `patrocinio.html` por um link `mailto:`.
+- Confira a abertura, o botão de pular, o menu, os anos da trajetória e os marcos **15, 17 e 23** em MIDIAS.md. As fotos desses marcos podem ser ilustrativas. Confirme também os créditos e as autorizações de uso.
+- Confira o Instagram @deb.seixas, o WhatsApp (31) 98379-4444, o link da MAPIN 360 e a prova La Misión Brasil de 11 a 15 de agosto de 2027. O contato abre o WhatsApp. O site não envia formulário por e-mail.
+- Confira se a hospedagem é a Hostinger e se os serviços e plugins ativos correspondem ao texto de privacidade. Revise links permanentes, título e descrição se usar um plugin de SEO.
+- Role até “Vou muito além da linha de chegada”. A entrevista usa debora-apresentacao-web.mp4 e debora-apresentacao-capa.jpg. Se o navegador exigir interação, use Ativar som do vídeo. Os quatro vídeos da galeria começam sem som. A repetição ocorre enquanto estiverem visíveis. Teste também as setas e a pausa manual.
+- Confira as páginas Patrocínio e Privacidade, o carrossel e o retorno ao início. Verifique a navegação sem estar conectado ao painel.
 
-## Usar na Hostinger com WordPress
+## Onde editar
 
-Este pacote contém páginas HTML completas. Abra `index.html` localmente para conferir o site. Para disponibilizá-lo junto ao WordPress, envie os três arquivos HTML e a pasta `assets` para uma subpasta do site na Hostinger, por exemplo `public_html/debora/`. Mantenha os arquivos na mesma estrutura e aponte os links do menu do WordPress para as páginas dessa subpasta. Colar um documento HTML completo em um bloco do editor do WordPress exige adaptação do conteúdo e carregamento separado do CSS e do JavaScript.
+As mídias já estão no tema em `assets/midia/`. Não é necessário enviá-las à Biblioteca de mídia. O conteúdo dos modelos é mantido em arquivos e não aparece no editor de blocos. Consulte MIDIAS.md para os nomes, proporções e descrições. No início, procure FOTO e o número do marco. Para uma nova foto, revise src, alt, width, height, --photo-ratio e o ajuste opcional data-tone. Os filtros de luz vêm do CSS.
+
+| Área | Arquivo no tema |
+|---|---|
+| Abertura e seis fotos | paginas/abertura/abertura.php |
+| Trajetória, vídeos, agenda e patrocinadores | paginas/inicio/inicio.php |
+| Contatos e carrossel | paginas/patrocinio/patrocinio.php |
+| Privacidade | paginas/politica-de-privacidade/politica-de-privacidade.php |
+| Fundos, cores e layout | assets/css/site.css |
+| Títulos e descrições | paginas.php |
+
+Para manter o projeto local sincronizado, edite debora.html, patrocinio.html, privacidade.html, debora.js, patrocinio.js e debora.css na raiz. Edite as funções específicas do WordPress diretamente em wordpress/tema/functions.php. Atualize este guia em wordpress/INSTRUCOES.md. Rode `python3 wordpress/gerar.py` na raiz para recriar os modelos, as cópias de mídia e os dois ZIPs. Faça backup antes de gerar novamente, pois alterações feitas só nos modelos gerados serão substituídas. No macOS, sips produz as cópias menores da trajetória. Sem ele o gerador usa as fotos originais. Confira o tamanho do ZIP antes do envio.

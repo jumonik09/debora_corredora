@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Manrope:wght@400;600;700;800&display=swap');
+/* WordPress — somente a página de patrocínio */
+body:has(#ds-patrocinio) .wp-block-post-title,
+body:has(#ds-patrocinio) .wp-site-blocks > :is(header,footer).wp-block-template-part {display:none!important}
+body:has(#ds-patrocinio) :is(.wp-site-blocks,main.wp-block-group,.wp-block-group,.wp-block-post-content):has(#ds-patrocinio),
+.wp-block-post-content > #ds-patrocinio {margin:0!important;padding:0!important;width:100%!important;max-width:none!important}
+#ds-patrocinio, #ds-patrocinio * {box-sizing:border-box}
+#ds-patrocinio {
+  --tinta:#422b63; --azul:#075985; --margem:max(5vw,calc((100% - 1200px)/2));
+  color:#32303b;background:#f7f7f5;font:400 1rem/1.75 Manrope,Arial,sans-serif;
+  overflow-wrap:anywhere;letter-spacing:normal;
+}
+#ds-patrocinio a {color:var(--azul);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#ds-patrocinio a:focus-visible {outline:3px solid #299abe;outline-offset:4px}
+#ds-patrocinio header, #ds-patrocinio footer {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px var(--margem);font-size:14px}
+#ds-patrocinio header {border-bottom:1px solid #ddd9e3}
+#ds-patrocinio header a, #ds-patrocinio footer a {text-decoration:none}
+#ds-patrocinio header a:hover, #ds-patrocinio footer a:hover {text-decoration:underline}
+#ds-patrocinio .ds-marca {color:#25282c;display:flex;align-items:center;gap:10px;font:800 42px/1 'Barlow Condensed',Impact,sans-serif;letter-spacing:-2px}
+#ds-patrocinio .ds-marca span {border-right:4px solid var(--azul);padding-right:12px;font:800 10px/1.5 Manrope,Arial,sans-serif;letter-spacing:1px}
+#ds-patrocinio footer {background:#2d203d;color:white;padding-block:30px}
+#ds-patrocinio footer a, #ds-patrocinio footer small {color:inherit;font-size:13px}
+@media(max-width:680px){
+ #ds-patrocinio footer {flex-direction:column;text-align:center;gap:10px}
+ #ds-patrocinio header {font-size:13px;gap:8px}
+ #ds-patrocinio .ds-marca {font-size:34px;gap:6px}
+ #ds-patrocinio .ds-marca span {font-size:9px;padding-right:7px}
+}
+
+
+#ds-patrocinio .ds-grid {
+ display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,92px);
+ align-items:center;max-width:1240px;margin:auto;padding:clamp(32px,5vw,72px) 5%;
+}
+#ds-patrocinio :is(h1,h2){font-family:'Barlow Condensed',Impact,sans-serif;font-weight:800;letter-spacing:-.02em;color:var(--tinta);line-height:1;margin:0}
+#ds-patrocinio h1 {font-size:clamp(50px,6.3vw,94px)}
+#ds-patrocinio h1 span {display:block;color:var(--azul)}
+#ds-patrocinio h2 {font-size:clamp(32px,3.6vw,48px)}
+#ds-patrocinio p {font:inherit;margin:16px 0 0;max-width:50ch}
+#ds-patrocinio .ds-label {font-size:12px;font-weight:800;letter-spacing:.13em;color:var(--azul);margin:0 0 16px}
+#ds-patrocinio .ds-actions {display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+#ds-patrocinio .ds-actions a {display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px;border-radius:10px;background:#ece6f3;color:#422b63;font-size:14px;text-decoration:none;text-align:center}
+#ds-patrocinio .ds-actions a:first-child {background:#075985;color:white}
+#ds-patrocinio .ds-actions a:hover {text-decoration:underline}
+#ds-patrocinio figure {margin:0 auto;width:min(100%,390px);padding:8px;border:1px solid #e3dce9;background:white;border-radius:22px;box-shadow:0 14px 42px #422b6312}
+#ds-patrocinio .ds-slide {display:block;width:100%;aspect-ratio:2/3;height:auto;object-fit:cover;border-radius:15px}
+#ds-patrocinio [hidden]{display:none!important}
+#ds-patrocinio .ds-controls {display:flex;align-items:center;justify-content:space-between;gap:4px;margin-top:8px}
+#ds-patrocinio button {border:0;border-radius:10px;color:#422b63;background:#f4f0f8;font:700 14px Manrope,Arial,sans-serif;min-width:44px;min-height:44px;cursor:pointer}
+#ds-patrocinio button:hover {background:#e5dbef}
+#ds-patrocinio button:focus-visible {outline:3px solid #075985;outline-offset:2px}
+#ds-patrocinio .ds-index {font-size:13px;color:#514660;font-variant-numeric:tabular-nums}
+#ds-patrocinio .ds-brands {display:flex;justify-content:space-between;align-items:center;gap:24px;background:#ede8f3;padding:clamp(32px,5vw,64px) var(--margem)}
+#ds-patrocinio .ds-brands p {margin-top:8px}
+#ds-patrocinio .ds-logo {display:block;background:#30203f;border-radius:14px;padding:18px 26px;flex:none}
+#ds-patrocinio .ds-logo img {display:block;width:150px;height:auto}
+#ds-patrocinio footer div {display:grid;text-align:center;gap:5px}
+@media(max-width:760px){
+ #ds-patrocinio .ds-grid {grid-template-columns:minmax(0,1fr)}
+ #ds-patrocinio h1 {font-size:clamp(44px,11vw,64px)}
+ #ds-patrocinio .ds-brands {flex-direction:column;text-align:center}
+ #ds-patrocinio .ds-actions a {flex:1 1 180px}
+ #ds-patrocinio footer {flex-direction:column;text-align:center}
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  #ds-patrocinio .ds-slide:not([hidden]) {animation:dsFotoEntrada .45s ease-out}
+}
+@keyframes dsFotoEntrada {from{opacity:.45}to{opacity:1}}
+
+/* Logo por URL */
+#ds-patrocinio a.ds-logo {color:#fff;text-decoration:none;text-align:center;font-weight:800}
+#ds-patrocinio .ds-logo img {max-width:100%}
+#ds-patrocinio .ds-index {font-variant-numeric:tabular-nums}

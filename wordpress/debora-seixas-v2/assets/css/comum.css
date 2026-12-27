@@ -1,0 +1,503 @@
+/* Débora Seixas — Versão 2 · comum */
+/* Débora Seixas — Versão 2 */
+:root {
+  --blue: #075985;
+  --navy: #25282c;
+  --gray: #e6e6e5;
+  --muted: #6b6c6e;
+  --line: #d5d5d3;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+body {
+  margin: 0;
+  background: #f7f7f5;
+  color: var(--navy);
+  font-family: Manrope, Arial, sans-serif;
+  font-size: 14px;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #38a0c4;
+  outline-offset: 6px;
+}
+button {
+  color: inherit;
+}
+::selection {
+  background: var(--blue);
+  color: white;
+}
+.header {
+  height: 94px;
+  padding: 0 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  background: #f7f7f5ef;
+  position: relative;
+  z-index: 10;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -3px;
+  gap: 12px;
+}
+.brand > span {
+  font-family: Manrope, sans-serif;
+  font-size: 10px;
+  letter-spacing: 1.7px;
+  line-height: 1.6;
+  font-weight: 800;
+}
+.brand i {
+  height: 29px;
+  width: 4px;
+  background: var(--blue);
+  transform: skew(-15deg);
+  margin-left: 5px;
+}
+h1,
+h2,
+h3 {
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+  margin: 0;
+  font-weight: 700;
+}
+h1 {
+  font-size: clamp(76px, 8.1vw, 128px);
+  line-height: 0.9;
+  letter-spacing: -1.7px;
+}
+h1 > span {
+  color: var(--blue);
+}
+.button {
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 19px 22px;
+  font-size: 11px;
+  font-weight: 800;
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+.button:hover {
+  transform: translateY(-3px);
+}
+.primary {
+  background: var(--blue);
+  color: white;
+}
+.primary:hover {
+  background: #06466a;
+}
+.button span {
+  font-size: 19px;
+}
+.section {
+  padding: 88px 6%;
+  scroll-margin-top: 20px;
+}
+h2 {
+  font-size: clamp(40px, 4.5vw, 66px);
+  line-height: 1.03;
+  letter-spacing: -0.6px;
+}
+h2 em {
+  font-style: normal;
+  color: var(--blue);
+}
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+.section-heading > p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 0;
+}
+footer {
+  padding: 38px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+footer p {
+  font-size: 10px;
+  color: var(--muted);
+}
+footer > span {
+  font-size: 8px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.skip {
+  position: fixed;
+  top: -100px;
+  left: 15px;
+  background: white;
+  padding: 15px;
+  z-index: 99;
+}
+.skip:focus {
+  top: 10px;
+}
+@media (min-width: 1500px) {
+  .header,
+  .hero,
+  .section,
+  footer {
+    padding-left: max(6%, calc((100vw - 1340px) / 2));
+    padding-right: max(6%, calc((100vw - 1340px) / 2));
+  }
+}
+@media (max-width: 950px) {
+  h1 {
+    font-size: 86px;
+  }
+  .section {
+    padding: 68px 6%;
+  }
+  footer p {
+    display: none;
+  }
+}
+@media (max-width: 680px) {
+  .header {
+    height: 77px;
+  }
+  .brand {
+    font-size: 35px;
+  }
+  .brand > span {
+    font-size: 8px;
+  }
+  h1 {
+    font-size: clamp(76px, 16vw, 108px);
+  }
+  .section {
+    padding: 55px 6%;
+  }
+  .section-heading {
+    display: block;
+  }
+  .section-heading > p {
+    margin-top: 18px;
+  }
+  footer {
+    flex-wrap: wrap;
+  }
+  footer > span {
+    margin-left: auto;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Acabamento: curvas discretas e sombras suaves. */
+:root {
+  --radius-small: 10px;
+  --radius-card: 20px;
+  --shadow-soft: 0 14px 42px #25282c0a;
+}
+.header {
+  background: #f7f7f5f5;
+}
+.button,
+.nav-cta,
+.menu-toggle,
+.back-top {
+  border-radius: var(--radius-small);
+}
+.button {
+  box-shadow: 0 6px 18px #07598512;
+}
+.button:hover {
+  box-shadow: 0 10px 24px #07598520;
+}
+@media (max-width: 380px) {
+  .header {
+    gap: 12px;
+  }
+}
+
+/* Espaçamento e leitura em telas de tamanhos diferentes. */
+:root {
+  --page-gutter: max(clamp(18px, 5vw, 72px), calc((100% - 1340px) / 2));
+  --brand-purple: #422b63;
+  --brand-border: #e7dfed;
+}
+
+.header,
+.hero,
+.section,
+footer {
+  padding-inline: var(--page-gutter);
+}
+
+.section {
+  padding-block: clamp(48px, 7vw, 96px);
+}
+
+.header .nav-cta,
+.header .menu-toggle {
+  min-height: 44px;
+  align-items: center;
+  color: var(--brand-purple);
+  border-color: var(--brand-border);
+}
+
+.header .nav-cta {
+  background: #f0ebf5;
+}
+
+.header .nav-cta:hover {
+  background: #e8deef;
+}
+
+.section h2 {
+  text-wrap: balance;
+}
+
+.button {
+  min-height: 44px;
+  max-width: 100%;
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+
+.button span {
+  flex-shrink: 0;
+}
+
+.ticket-info strong,
+.section-heading > p,
+.about-copy .about-story,
+.next-race > div > p:not(.eyebrow) {
+  font-size: 0.875rem;
+}
+
+.partnership-page {
+  background: #faf9fc;
+}
+
+.partnership-page .header {
+  background: transparent;
+  border-color: #e7e0ee;
+}
+
+.partnership-home {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: #422b63;
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
+.partnership-home:hover {
+  text-decoration: underline;
+}
+
+.site-footer.partnership-footer {
+  padding-block: 26px;
+}
+.partnership-footer .footer-bottom {
+  border: 0;
+  padding-top: 0;
+}
+
+footer .back-top {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 680px) {
+
+  footer {
+    gap: 16px;
+  }
+}
+
+.site-footer {
+  display: block;
+  margin-top: clamp(28px, 5vw, 64px);
+  padding-block: clamp(36px, 6vw, 76px) 20px;
+  background: #2d203d;
+  color: #f8f4fb;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 22rem);
+  align-items: end;
+  gap: clamp(24px, 6vw, 80px);
+  padding-bottom: clamp(28px, 5vw, 52px);
+}
+
+.footer-identity .brand {
+  width: fit-content;
+  color: inherit;
+}
+
+.site-footer .footer-motto {
+  display: block;
+  max-width: 23ch;
+  margin: 18px 0 0;
+  color: inherit;
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+  font-size: clamp(1.75rem, 3.8vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.footer-links {
+  font-style: normal;
+  border-top: 1px solid #f8f4fb38;
+}
+
+.footer-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  min-height: 50px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f8f4fb38;
+  font-size: 0.875rem;
+}
+
+.footer-contact-label,
+.footer-bottom {
+  color: #ddd0e8;
+}
+
+.footer-contact-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.footer-icon {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  color: #e1c7f5;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.footer-contact-detail {
+  font-weight: 700;
+}
+
+.footer-bottom {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #f8f4fb38;
+  font-size: 0.8125rem;
+}
+
+.footer-bottom small {
+  font-size: inherit;
+}
+
+.footer-credit {
+  color: #f8f4fb;
+}
+
+.footer-meta-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-privacy {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.footer-top {
+  justify-self: end;
+}
+
+.site-footer a:hover {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.site-footer a:focus-visible {
+  outline-color: #e1c7f5;
+}
+
+@media (max-width: 680px) {
+  .footer-main,
+  .footer-bottom {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-bottom {
+    justify-items: center;
+    text-align: center;
+  }
+
+  .footer-top {
+    justify-self: center;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 680px) {
+  html:not(.js-ready) .menu-toggle {
+    display: none;
+  }
+}

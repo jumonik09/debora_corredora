@@ -1,0 +1,16 @@
+/* Home da Débora — CSS adicional global */
+body.page-id-9 .wp-site-blocks > header.wp-block-template-part,
+body.page-id-9 .wp-site-blocks > footer.wp-block-template-part,
+body.page-id-9 .wp-block-post-title {
+  display: none !important;
+}
+
+body.page-id-9 .wp-site-blocks,
+body.page-id-9 .wp-site-blocks > main,
+body.page-id-9 .wp-site-blocks > main > .wp-block-group,
+body.page-id-9 .wp-block-post-content {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  width: 100% !important;
+}

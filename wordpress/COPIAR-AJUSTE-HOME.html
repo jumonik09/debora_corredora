@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Home V2 · CSS adicional global</title><style>body{max-width:850px;margin:auto;padding:5vw;background:#faf8f3;font:17px/1.5 system-ui;color:#362f27}button{padding:14px 24px;background:#372d24;color:white;border:0;border-radius:24px;font-weight:bold;cursor:pointer}textarea{margin-top:20px;width:100%;height:55vh;box-sizing:border-box;padding:16px}</style><h1>Home · Abertura direta</h1><p>No WordPress, entre em Aparência → Editor → Estilos → ⋮ → CSS adicional. Cole no final do CSS global e salve. Preserve os códigos do bloco da Home.</p><button>Copiar CSS adicional</button><textarea readonly aria-label="CSS adicional">/* Home da Débora — CSS adicional global */
+body.page-id-9 .wp-site-blocks &gt; header.wp-block-template-part,
+body.page-id-9 .wp-site-blocks &gt; footer.wp-block-template-part,
+body.page-id-9 .wp-block-post-title {
+  display: none !important;
+}
+
+body.page-id-9 .wp-site-blocks,
+body.page-id-9 .wp-site-blocks &gt; main,
+body.page-id-9 .wp-site-blocks &gt; main &gt; .wp-block-group,
+body.page-id-9 .wp-block-post-content {
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: none !important;
+  width: 100% !important;
+}</textarea><script>const b=document.querySelector('button'),t=document.querySelector('textarea');b.onclick=async()=>{t.select();try{await navigator.clipboard.writeText(t.value);b.textContent='CSS copiado'}catch{b.textContent=document.execCommand('copy')?'CSS copiado':'Pressione ⌘C ou Ctrl+C'}}</script></html>

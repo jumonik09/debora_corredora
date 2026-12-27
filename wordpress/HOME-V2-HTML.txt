@@ -1,0 +1,680 @@
+<div id="ds-v2">
+    
+    
+    <header class="header"><a class="brand" href="#inicio" aria-label="Débora Seixas, início">DS<span>DÉBORA<br>SEIXAS</span><i></i></a><button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu <span aria-hidden="true">☰</span></button>
+        <nav id="navigation" aria-label="Navegação principal">
+            <a href="#sobre">Sobre mim</a>
+            <a href="#trajetoria">Minha trajetória</a>
+            <a class="nav-cta" href="https://deboraseixasrunning.com.br/patrocinio/">Patrocínio</a>
+        </nav>
+    </header>
+    <div id="conteudo" tabindex="-1">
+        <section class="hero" id="inicio">
+            <!-- CAPA · 29_08_26.webp · fundo em .hero-finish::before no CSS. -->
+            <div class="hero-finish" aria-hidden="true"></div>
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="live-dot"></span> DÉBORA SEIXAS · ATLETA</p>
+                <h1>
+                    <span class="hero-title-line">CADA PASSO.</span>
+                    <span class="hero-title-line">UM NOVO</span>
+                    <span class="hero-title-line hero-title-accent">PROPÓSITO.</span>
+                </h1>
+                <div class="hero-actions">
+                    <a class="button primary" href="#trajetoria">Conheça minha trajetória</a>
+                </div>
+            </div>
+        </section>
+        <div class="ticker" aria-hidden="true">
+            <div>CORAGEM PARA COMEÇAR <span>✳</span> DISCIPLINA PARA CONTINUAR <span>✳</span> VONTADE DE IR ALÉM <span>✳</span> CORAGEM PARA COMEÇAR <span>✳</span> DISCIPLINA PARA CONTINUAR <span>✳</span></div>
+        </div>
+        <section id="sobre" class="section about reveal">
+            <div>
+                <div>
+                    <h2 class="about-title">Vou muito além<br>da linha de <em>chegada.</em></h2>
+                </div>
+                <div class="about-copy">
+                    <p class="intro">Sou Débora Seixas.</p>
+
+                    <p class="about-story">Represento Conceição do Mato Dentro desde os 11 anos, quando jogava handebol. Comecei a correr em janeiro de 2020 e disputei minha primeira prova em outubro de 2022.</p>
+
+                    <p class="about-story">Hoje represento a cidade em corridas de asfalto e de trilha.</p>
+
+                    <p class="about-story">Entre o asfalto e as trilhas, encontrei na corrida um jeito de conhecer novos lugares e ir além dos meus próprios limites.</p>
+
+                    <a class="button about-trajectory" href="#trajetoria">Explore minha trajetória</a>
+                </div>
+            </div>
+            <div class="about-visual">
+                <!-- A entrevista tem áudio próprio. O segundo vídeo da galeria mostra a corrida à beira do lago e usa outro arquivo. -->
+                <!-- VÍDEO · Vídeo de apresentação de Débora Seixas · debora-apresentacao-web.mp4 · Capa debora-apresentacao-capa.jpg · Troque source, poster e o link. -->
+                <video class="about-video" width="540" height="960" autoplay muted playsinline loop controls preload="metadata" poster="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-apresentacao-capa.jpg" aria-label="Vídeo de apresentação de Débora Seixas">
+                    <source src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-apresentacao-web.mp4" type="video/mp4">
+                    <a href="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-apresentacao-web.mp4">Abrir o vídeo</a>
+                </video>
+                <button class="button about-trajectory about-video-play" type="button" hidden>
+                    Ativar som do vídeo
+                </button>
+            </div>
+        </section>
+        <!-- Ajustes de luz da trajetória. Escolha o filtro no atributo data-tone de cada imagem. -->
+        <svg width="0" height="0" aria-hidden="true" class="tone-filters" xmlns="http://www.w3.org/2000/svg">
+        <filter id="tone-lift-strong" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+                <feFuncR type="table" tableValues="0 .23 .42 .59 .72 .82 .90 .96 1"></feFuncR>
+                <feFuncG type="table" tableValues="0 .23 .42 .59 .72 .82 .90 .96 1"></feFuncG>
+                <feFuncB type="table" tableValues="0 .23 .42 .59 .72 .82 .90 .96 1"></feFuncB>
+            </feComponentTransfer>
+        </filter>
+        <filter id="tone-lift" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+                <feFuncR type="table" tableValues="0 .16 .31 .45 .58 .70 .81 .91 1"></feFuncR>
+                <feFuncG type="table" tableValues="0 .16 .31 .45 .58 .70 .81 .91 1"></feFuncG>
+                <feFuncB type="table" tableValues="0 .16 .31 .45 .58 .70 .81 .91 1"></feFuncB>
+            </feComponentTransfer>
+        </filter>
+        <filter id="tone-soft-lift" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+                <feFuncR type="table" tableValues="0 .14 .28 .41 .54 .66 .78 .89 1"></feFuncR>
+                <feFuncG type="table" tableValues="0 .14 .28 .41 .54 .66 .78 .89 1"></feFuncG>
+                <feFuncB type="table" tableValues="0 .14 .28 .41 .54 .66 .78 .89 1"></feFuncB>
+            </feComponentTransfer>
+        </filter>
+        <filter id="tone-depth" color-interpolation-filters="sRGB">
+            <feComponentTransfer>
+                <feFuncR type="table" tableValues="0 .11 .22 .34 .46 .59 .72 .85 1"></feFuncR>
+                <feFuncG type="table" tableValues="0 .11 .22 .34 .46 .59 .72 .85 1"></feFuncG>
+                <feFuncB type="table" tableValues="0 .11 .22 .34 .46 .59 .72 .85 1"></feFuncB>
+            </feComponentTransfer>
+        </filter>
+    </svg>
+        <section id="trajetoria" class="section journey">
+            <div class="section-heading">
+                <div>
+                    <h2 class="trajectory-title">Minha história em <em>quilômetros.</em></h2>
+                    <div class="journey-years" role="navigation" aria-label="Provas por ano">
+                        <a href="#trilha-2026">2026</a>
+                        <a href="#trilha-2025">2025</a>
+                        <a href="#trilha-2024">2024</a>
+                        <a href="#trilha-2023">2023</a>
+                        <a href="#trilha-2022">2022</a>
+                    </div>
+                </div>
+            </div>
+            <div class="race-timeline">
+                <div class="timeline-year">
+                    <h3 id="trilha-2026">2026</h3>
+                    <aside class="award-2026" aria-labelledby="premio-2026">
+                        <!-- PRÊMIO • Recorte quadrado definido em .award-portrait. -->
+                        <img class="award-portrait" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/premio-2026.jpeg" alt="Débora Seixas com o troféu diante do painel da 2ª edição do Prêmio Melhores do Ano 2026" width="738" height="738" loading="lazy">
+                        
+                        <div class="award-copy">
+                            <small>Reconhecimento esportivo · 2ª edição</small>
+                            <h4 id="premio-2026">Prêmio Melhores do Ano 2026</h4>
+                            <p>Em Conceição do Mato Dentro (MG), recebi o Prêmio Melhores do Ano pelo meu desempenho no esporte.</p>
+                            <a href="https://www.cmd.mg.gov.br/portal/noticias/0/3/51942/67-categorias-4211-participantes-59634-votos-registrados-e-muitos-talentos-reconhecidos/" target="_blank" rel="noopener">Ver anúncio da Prefeitura</a>
+                        </div>
+                    </aside>
+                    <ol start="42" reversed="" role="list">
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">42</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-12-06" aria-label="06/12/2026"><b>06</b>dez</time>
+                                <h4>27ª Volta Internacional da Pampulha</h4>
+                                <p>Belo Horizonte, MG</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">41</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-10-17" aria-label="17/10/2026"><b>17</b>out</time>
+                                <h4>Brou Espinhaço Trail 2026</h4>
+                                <p>Conceição do Mato Dentro, MG</p>
+                            </div>
+                        </li>
+                        <li class="timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">40</span>
+                            <!-- FOTO 40 · 30º Encontro Delas · encontro-delas-2026.jpg · Atualize src, alt, width, height e a proporção em inicio.css. -->
+                            <div class="race-photo" data-prova="40">
+                                <img src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/encontro-delas-2026-scaled.jpg" alt="Débora Seixas com o troféu de primeiro lugar no 30º Encontro Delas" width="1600" height="2400" loading="lazy" decoding="async">
+                            </div>
+                            <div class="timeline-copy">
+                                <time datetime="2026-10-11">11/10/2026</time>
+                                <h4>30º Encontro Delas</h4>
+                                <p>Belo Horizonte, MG</p>
+                                <p class="timeline-result timeline-result--gold"><span aria-hidden="true">🏆</span> 1º lugar</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">39</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-09-26" aria-label="26/09/2026"><b>26</b>set</time>
+                                <h4>Kmon Ride Mato Dentro Outdoor Festival &#8211; Trail</h4>
+                                <p>Conceição do Mato Dentro, MG</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 2º lugar</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">38</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-09-11" aria-label="11/09/2026"><b>11</b>set</time>
+                                <h4>Ultra Brou Arraial d’Ajuda 2026</h4>
+                                <p>Porto Seguro, BA</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">37</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-08-29" aria-label="29/08/2026"><b>29</b>ago</time>
+                                <h4>Brail Trail Macacos 2026</h4>
+                                <p>Nova Lima, MG</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">36</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-08-15" aria-label="15/08/2026"><b>15</b>ago</time>
+                                <h4>Brou Trail Run Mariana 2026</h4>
+                                <p>Mariana, MG</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">35</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-07-25" aria-label="25/07/2026"><b>25</b>jul</time>
+                                <h4>XTERRA Mina de Águas Claras 2026</h4>
+                                <p>Nova Lima, MG</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">34</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-07-18" aria-label="18/07/2026"><b>18</b>jul</time>
+                                <h4>Brou Trail Casa Branca 2026</h4>
+                                <p>Brumadinho, MG</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">33</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-05-17" aria-label="17/05/2026"><b>17</b>mai</time>
+                                <h4>Maratona Oficial de Belo Horizonte</h4>
+                                <p>42 km · Belo Horizonte, MG</p>
+                            </div>
+                        </li>
+                        <li class="timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">32</span>
+                            <!-- FOTO 32 · Circuito de Corridas de Santana do Riacho · lapinha-2026.jpg · Atualize src, alt, width, height e a proporção em inicio.css. -->
+                            <div class="race-photo" data-prova="32">
+                                <img src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/lapinha-2026.jpg" alt="Débora Seixas sorrindo durante a corrida em Lapinha da Serra" width="1600" height="2400" loading="lazy" decoding="async">
+                            </div>
+                            <div class="timeline-copy">
+                                <time datetime="2026-04-26">26/04/2026</time>
+                                <h4>Circuito de Corridas de Santana do Riacho</h4>
+                                <p>Santana do Riacho, MG</p>
+                                <p class="timeline-result timeline-result--gold"><span aria-hidden="true">🏆</span> 1º lugar</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">31</span>
+                            <div class="timeline-copy">
+                                <time datetime="2026-03-29" aria-label="29/03/2026"><b>29</b>mar</time>
+                                <h4>Corrida Supermercados BH 2026</h4>
+                                <p>Belo Horizonte, MG</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div class="timeline-year">
+                    <h3 id="trilha-2025">2025</h3>
+                    <ol start="30" reversed="" role="list">
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">30</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-12-31" aria-label="31/12/2025"><b>31</b>dez</time>
+                                <h4>100ª Corrida Internacional de São Silvestre</h4>
+                                <p>São Paulo, SP · 15 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result">359º lugar geral de 44.862</p>
+                                    <p class="timeline-result">68º lugar na categoria de 3.131</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">29</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-11-29" aria-label="29/11/2025"><b>29</b>nov</time>
+                                <h4>Treme Terra Trail Run</h4>
+                                <p>Contagem, MG · 22 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 3º lugar geral</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">28</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-11-15" aria-label="15/11/2025"><b>15</b>nov</time>
+                                <h4>Super Brou Espinhaço Trail Run 2025</h4>
+                                <p>Conceição do Mato Dentro, MG</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 03º lugar</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">27</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-11-08" aria-label="08/11/2025"><b>08</b>nov</time>
+                                <h4>XTreme Espinhaço (Milho Verde)</h4>
+                                <p>Milho Verde, MG · 14 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 2º lugar geral</p>
+                            </div>
+                        </li>
+                        <li class="timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">26</span>
+                            <!-- FOTO 26 · 1ª Corrida da Roça · debora-galeria-26.jpg · Atualize src, alt, width, height e a proporção em inicio.css. -->
+                            <div class="race-photo" data-prova="26">
+                                <img data-tone="soft-lift" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-galeria-26-scaled.jpg" alt="Débora Seixas com o número 572" width="1600" height="2401" loading="lazy" decoding="async">
+                            </div>
+                            <div class="timeline-copy">
+                                <time datetime="2025-10-26">26/10/2025</time>
+                                <h4>1ª Corrida da Roça</h4>
+                                <p>Conceição do Mato Dentro, MG · 5 km</p>
+                                <p class="timeline-result timeline-result--gold"><span aria-hidden="true">🏆</span> 1º lugar geral</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">25</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-10-25" aria-label="25/10/2025"><b>25</b>out</time>
+                                <h4>Trail + Kids Desafio Brou Itabirito 2025</h4>
+                                <p>Itabirito, MG · 20 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 3º lugar na categoria</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar no geral feminino</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">24</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-10-19" aria-label="19/10/2025"><b>19</b>out</time>
+                                <h4>Corrida do Cruzeiro</h4>
+                                <div class="timeline-results">
+                                    <p class="timeline-result">14º lugar na categoria</p>
+                                    <p class="timeline-result">22º lugar geral</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">23</span>
+                            <!-- FOTO 23 · Imagem ilustrativa · Desafio Brou (Monte Carmelo) · arraial-beira-mar.jpg · Atualize src, alt, width, height e a proporção em inicio.css. -->
+                            <div class="race-photo" data-prova="23">
+                                <img data-tone="depth" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/arraial-beira-mar-scaled.jpg" alt="Débora Seixas correndo sozinha na areia à beira-mar" width="1600" height="2400" loading="lazy" decoding="async">
+                            </div>
+                            <div class="timeline-copy">
+                                <time datetime="2025-09-27">27/09/2025</time>
+                                <h4>Desafio Brou (Monte Carmelo)</h4>
+                                <p>Monte Carmelo, MG · 15 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result timeline-result--gold"><span aria-hidden="true">🏆</span> 1º lugar na categoria</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 2º lugar geral</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">22</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-09-21" aria-label="21/09/2025"><b>21</b>set</time>
+                                <h4>Festival Mountain Bike &amp; Trail Run Nova Lima 2025</h4>
+                                <p>Nova Lima, MG · 12 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 2º lugar geral</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">21</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-09-14" aria-label="14/09/2025"><b>14</b>set</time>
+                                <h4>Bop Games Run 2025 &#8211; Etapa Belo Horizonte</h4>
+                                <p>Belo Horizonte, MG · 10 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 3º lugar geral</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">20</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-08-30" aria-label="30/08/2025"><b>30</b>ago</time>
+                                <h4>Mato Dentro Outdoor Festival</h4>
+                                <p>Conceição do Mato Dentro, MG · 15 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar no geral feminino</p>
+                            </div>
+                        </li>
+                        <li class="timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">19</span>
+                            <!-- FOTO 19 · 1ª CMD Run · debora-galeria-19.jpg · Atualize src, alt, width, height e a proporção em inicio.css. -->
+                            <div class="race-photo" data-prova="19">
+                                <img src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-galeria-19.jpg" alt="Débora Seixas sorrindo ao olhar o relógio" width="1367" height="2048" loading="lazy" decoding="async">
+                            </div>
+                            <div class="timeline-copy">
+                                <time datetime="2025-08-24">24/08/2025</time>
+                                <h4>1ª CMD Run</h4>
+                                <p>7 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result timeline-result--gold"><span aria-hidden="true">🏆</span> 1º lugar geral entre moradores</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar geral</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">18</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-08-03" aria-label="03/08/2025"><b>03</b>ago</time>
+                                <h4>Desafio da Ponte Rio–Niterói 2025</h4>
+                                <p>Rio de Janeiro, RJ · 21 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result">49º lugar na categoria</p>
+                                    <p class="timeline-result">1196º lugar geral</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">17</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-08-02" aria-label="02/08/2025"><b>02</b>ago</time>
+                                <h4>DESAFIO BROU TRAIL RUN &#8211; Mariana, 2025</h4>
+                                <p>Mariana, MG · 7 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 2º lugar na categoria</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar geral</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">16</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-07-19" aria-label="19/07/2025"><b>19</b>jul</time>
+                                <h4>TRAIL RUN Brumadinho</h4>
+                                <p>Brumadinho, MG · 15 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 3º lugar geral</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">15</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-07-12" aria-label="12/07/2025"><b>12</b>jul</time>
+                                <h4>XTreme Espinhaço (Diamantina)</h4>
+                                <p>Diamantina, MG · 14 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 2º lugar no geral feminino</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">14</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-06-07" aria-label="07/06/2025"><b>07</b>jun</time>
+                                <h4>Desafio Brou (Nova Lima) 2025</h4>
+                                <p>Nova Lima, MG · Percurso longo (19 km)</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar geral</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 5º lugar na categoria</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">13</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-06-01" aria-label="01/06/2025"><b>01</b>jun</time>
+                                <h4>16ª MEIA MARATONA INTERNACIONAL DE BH &#8211; 2025</h4>
+                                <p>Belo Horizonte, MG · 21 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result">30º lugar na categoria</p>
+                                    <p class="timeline-result">195º lugar geral</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">12</span>
+                            <!-- FOTO 12 · Corrida Rocca · debora-corrida-rosa.jpg · Atualize src, alt, width, height e a proporção em inicio.css. -->
+                            <div class="race-photo" data-prova="12">
+                                <img data-tone="lift" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-corrida-rosa-scaled.jpg" alt="Débora Seixas correndo de camiseta rosa com árvores ao fundo" width="1600" height="2405" loading="lazy" decoding="async">
+                            </div>
+                            <div class="timeline-copy">
+                                <time datetime="2025-05-25">25/05/2025</time>
+                                <h4>Corrida Rocca</h4>
+                                <p>5 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result timeline-result--gold"><span aria-hidden="true">🏆</span> 1º lugar na faixa etária</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 7º lugar no geral feminino</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">11</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-05-18" aria-label="18/05/2025"><b>18</b>mai</time>
+                                <h4>IRON RUNNER BRASIL 2025</h4>
+                                <p>Mariana, MG · 24 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 3º lugar na categoria</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 10º lugar no geral feminino</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">10</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-04-13" aria-label="13/04/2025"><b>13</b>abr</time>
+                                <h4>Brumadinho Trail Run</h4>
+                                <p>Brumadinho, MG · 14 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 5º lugar no geral feminino</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">09</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-04-06" aria-label="06/04/2025"><b>06</b>abr</time>
+                                <h4>SMILE RUN</h4>
+                                <p>Belo Horizonte, MG · 5 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 2º lugar entre os profissionais do CRO</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 3º lugar no geral feminino</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">08</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-03-22" aria-label="22/03/2025"><b>22</b>mar</time>
+                                <h4>Bota Pra Correr Olympikus</h4>
+                                <p>21 km</p>
+                                <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar geral</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry timeline-entry--podium">
+                            <span class="timeline-number" aria-hidden="true">07</span>
+                            <div class="timeline-copy">
+                                <time datetime="2025-02-15" aria-label="15/02/2025"><b>15</b>fev</time>
+                                <h4>Cambotas Trail Fest</h4>
+                                <p>Barão de Cocais, MG · 17 km</p>
+                                <div class="timeline-results">
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 9º lugar no geral feminino</p>
+                                    <p class="timeline-result"><span aria-hidden="true">🏆</span> 4º lugar na categoria de 31 a 40 anos</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div class="timeline-year">
+                    <h3 id="trilha-2024">2024</h3>
+                    <ol start="6" reversed="" role="list">
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">06</span>
+                            <div class="timeline-copy">
+                                <time datetime="2024-12-15" aria-label="15/12/2024"><b>15</b>dez</time>
+                                <h4>MINAS RACE TRAIL RUN</h4>
+                                <p>Lagoa Santa, MG</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">05</span>
+                            <div class="timeline-copy">
+                                <time datetime="2024-08-03" aria-label="03/08/2024"><b>03</b>ago</time>
+                                <h4>Trail Desafio Brou Mariana 2024</h4>
+                                <p>Mariana, MG</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div class="timeline-year">
+                    <h3 id="trilha-2023">2023</h3>
+                    <ol start="4" reversed="" role="list">
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">04</span>
+                            <div class="timeline-copy">
+                                <time datetime="2023-12-31" aria-label="31/12/2023"><b>31</b>dez</time>
+                                <h4>98ª Corrida Internacional de São Silvestre</h4>
+                                <p>São Paulo, SP</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">03</span>
+                            <div class="timeline-copy">
+                                <time datetime="2023-11-04" aria-label="04/11/2023"><b>04</b>nov</time>
+                                <h4>Super Brou Espinhaço 2023 &#8211; TRAIL RUN</h4>
+                                <p>Conceição do Mato Dentro, MG</p>
+                            </div>
+                        </li>
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">02</span>
+                            <div class="timeline-copy">
+                                <time datetime="2023-09-03" aria-label="03/09/2023"><b>03</b>set</time>
+                                <h4>FRAME RUN 2023</h4>
+                                <p>Belo Horizonte, MG</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+                <div class="timeline-year">
+                    <h3 id="trilha-2022">2022</h3>
+                    <ol start="1" reversed="" role="list">
+                        <li class="compact timeline-entry">
+                            <span class="timeline-number" aria-hidden="true">01</span>
+                            <div class="timeline-copy">
+                                <time datetime="2022-10-12" aria-label="12/10/2022"><b>12</b>out</time>
+                                <h4>I CORRIDA DA ODONTO</h4>
+                                <p>Belo Horizonte, MG</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+        <section id="agenda" class="next-race section reveal">
+            <div>
+                <h2 class="next-race-title">Meu próximo desafio<br>já tem <em>lugar aqui.</em></h2>
+                <p>De <strong>11 a 15 de agosto de 2027</strong>, Passa Quatro (MG) recebe a 12ª edição da La Misión Brasil. É nas montanhas da Serra Fina que vou encarar meu próximo desafio.</p>
+                <p class="next-race-sponsor">Busco marcas que queiram apoiar minha preparação e fazer parte dessa jornada, dos treinos à linha de chegada.<br>
+                    <strong>Vamos conversar sobre patrocínio?</strong></p>
+                <a class="button primary" href="https://wa.me/5531983794444" aria-label="Apoie meu próximo desafio pelo WhatsApp">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20.5 11.8a8.5 8.5 0 0 1-12.4 7.6L4 20.5l1.1-4A8.5 8.5 0 1 1 20.5 11.8Z"></path>
+                        <path d="M9.7 8.2 8.9 8a1.2 1.2 0 0 0-1.1 1.3c.2 3 3.5 6.3 6.5 6.8l.5-.1c1.5-.3 1.7-1 1.7-1l.2-.8-2.3-1.1-.9 1a6.7 6.7 0 0 1-2.9-2.8l.8-.9-1-2Z"></path>
+                    </svg>
+                    Apoie meu próximo desafio
+                </a>
+            </div>
+            <div class="race-ticket">
+                <div class="ticket-top">
+                    <span>PRÓXIMA PROVA</span>
+                    <button class="brand ticket-brand" type="button" aria-label="Ampliar o cartão da La Misión Brasil" aria-pressed="false">DS<span>DÉBORA<br>SEIXAS</span></button>
+                </div>
+                <h3>La Misión Brasil</h3>
+                <div class="ticket-info">
+                    <div><span>LOCAL</span><strong>Passa Quatro, MG</strong></div>
+                    <div><span>EDIÇÃO</span><strong>12ª</strong></div>
+                    <div><span>DATA</span><strong>11 a 15 de agosto de 2027</strong></div>
+                </div>
+                <div class="ticket-bottom"><span class="barcode" aria-hidden="true"></span><a class="text-link" href="https://www.lamisionbrasil.com.br/a-prova/">Sobre a prova</a></div>
+            </div>
+        </section>
+        
+        <!-- FUNDO DO CONVITE · corrida_cro.png · .sponsorship::before no CSS. -->
+        <section id="galeria" class="section gallery reveal">
+            <div class="journey-feature">
+                <div class="journey-feature-copy">
+                    <p class="eyebrow">04 / FORA DO CRONÔMETRO</p>
+                    <h2 class="gallery-title">O que move <em>minha jornada.</em></h2>
+                    <p>Meus treinos, minhas provas e os momentos que quero guardar na memória.</p>
+                </div>
+                <div class="journey-reel">
+                    <div class="journey-video-gallery" id="journey-video-gallery" role="region" aria-label="Vídeos da minha trajetória" tabindex="0">
+                        <!-- VÍDEO · Débora Seixas correndo · debora_corredora2-web.mp4 · Capa debora_corredora2-capa.png · Troque source, poster e o link. -->
+                        <video class="journey-video" width="540" height="960" controls muted loop playsinline preload="none" poster="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_corredora2-capa.png" aria-label="Débora Seixas correndo">
+                            <source src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_corredora2-web.mp4" type="video/mp4">
+                            <a href="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_corredora2-web.mp4">Abrir o vídeo</a>
+                        </video>
+                        <!-- VÍDEO · O que move minha jornada, por Débora Seixas · debora_video-web.mp4 · Capa debora_video-capa.png · Troque source, poster e o link. -->
+                        <video class="journey-video" width="540" height="960" controls muted loop playsinline preload="none" poster="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_video-capa.png" aria-label="O que move minha jornada, por Débora Seixas">
+                            <source src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_video-web.mp4" type="video/mp4">
+                            <a href="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_video-web.mp4">Abrir o vídeo</a>
+                        </video>
+                        <!-- VÍDEO · Mais um momento da trajetória de Débora Seixas · debora_4-web.mp4 · Capa debora_4-capa.png · Troque source, poster e o link. -->
+                        <video class="journey-video" width="540" height="960" controls muted loop playsinline preload="none" poster="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_4-capa.png" aria-label="Mais um momento da trajetória de Débora Seixas">
+                            <source src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_4-web.mp4" type="video/mp4">
+                            <a href="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_4-web.mp4">Abrir o vídeo</a>
+                        </video>
+                        <!-- VÍDEO · Débora Seixas em movimento · debora_corredora3-web.mp4 · Capa debora_corredora3-capa.png · Troque source, poster e o link. -->
+                        <video class="journey-video" width="540" height="960" controls muted loop playsinline preload="none" poster="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_corredora3-capa.png" aria-label="Débora Seixas em movimento">
+                            <source src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_corredora3-web.mp4" type="video/mp4">
+                            <a href="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora_corredora3-web.mp4">Abrir o vídeo</a>
+                        </video>
+                    </div>
+                    <div class="journey-reel-controls" hidden>
+                        <button type="button" aria-controls="journey-video-gallery" aria-label="Vídeo anterior">←</button>
+                        <button type="button" aria-controls="journey-video-gallery" aria-label="Próximo vídeo">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="patrocinio" class="sponsorship section reveal">
+            <div class="sponsor-top">
+                <p class="eyebrow">JUNTOS, MAIS LONGE</p><a class="brand sponsor-brand" href="#inicio" aria-label="Débora Seixas, início">DS<span>DÉBORA<br>SEIXAS</span></a></div>
+            <h2>Na minha jornada,<br>conto com quem<br><em>acredita.</em></h2>
+            <div class="sponsor-bottom">
+                <p><strong>Sua marca pode correr comigo.</strong> Apoie minha preparação e acompanhe minhas próximas provas, do asfalto às trilhas.</p><a class="button light" id="contact-open" href="https://wa.me/5531983794444">Converse comigo sobre patrocínio</a></div>
+            <!-- LOGO · mapin360-logo.png · Atualize a imagem, as dimensões e o link da marca. -->
+            <div class="partner-spaces"><span><strong class="partner-title">Patrocinadores</strong><br>Obrigada a quem corre comigo.</span><a class="partner-brand" href="https://mapin360.com/" target="_blank" rel="noopener" aria-label="Visitar o site da MAPIN 360 (abre em nova aba)"><img src="data:image/png;base64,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" alt="MAPIN 360" width="300" height="102"></a></div>
+        </section>
+    </div>
+    <footer class="site-footer">
+        <div class="footer-main">
+            <div class="footer-identity">
+                <a class="brand" href="#inicio" aria-label="Débora Seixas, início">DS<span>DÉBORA<br>SEIXAS</span></a>
+                <p class="footer-motto">A cada chegada, levo comigo a vontade de correr mais longe.</p>
+            </div>
+            <address class="footer-links">
+                <a href="https://www.instagram.com/deb.seixas/">
+                    <span class="footer-contact-label"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"></circle></svg> Instagram</span>
+                    <span class="footer-contact-detail">@deb.seixas</span>
+                </a>
+                <a href="https://wa.me/5531983794444">
+                    <span class="footer-contact-label"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.4 7.6L4 20.5l1.1-4A8.5 8.5 0 1 1 20.5 11.8Z"></path><path d="M9.7 8.2 8.9 8a1.2 1.2 0 0 0-1.1 1.3c.2 3 3.5 6 6.3 6.5.8.1 1.5-.3 1.7-1l.2-.8-2.3-1.1-.9 1a6.7 6.7 0 0 1-2.9-2.8l.8-.9-1-2Z"></path></svg> WhatsApp</span>
+                    <span class="footer-contact-detail">(31) 98379-4444</span>
+                </a>
+            </address>
+        </div>
+        <div class="footer-bottom">
+            <small>© <span id="year">2026</span> Débora Seixas</small>
+            <div class="footer-meta-links">
+                <a class="footer-credit" href="https://mapin360.com/">Criado por <strong>MAPIN 360º</strong></a>
+                <a class="footer-privacy" href="https://deboraseixasrunning.com.br/politicadeprivacidade/">Política de Privacidade</a>
+                
+            </div>
+            <a class="footer-top" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
+    <!-- FUNDO DO CONTATO · 11_10_26.webp · #contact-dialog no CSS. -->
+    <dialog id="contact-dialog" aria-labelledby="contact-title"><button class="close-dialog" aria-label="Fechar">×</button>
+        <p class="eyebrow">VAMOS JUNTOS</p>
+        <h2 id="contact-title">Vamos conversar<br>sobre patrocínio?</h2>
+        <p>Quero conhecer sua proposta de patrocínio.</p>
+        <a class="button primary" href="https://wa.me/5531983794444" aria-label="Vamos conversar? WhatsApp (31) 98379-4444">Vamos conversar?</a>
+        <p>WhatsApp · (31) 98379-4444</p>
+    </dialog>
+</div>

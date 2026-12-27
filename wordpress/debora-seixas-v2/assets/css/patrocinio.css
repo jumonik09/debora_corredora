@@ -1,0 +1,199 @@
+/* Débora Seixas — Versão 2 · patrocinio */
+.partnership-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(36px, 6vw, 96px);
+  padding-block: clamp(48px, 7vw, 110px);
+}
+
+.partnership-copy h1 {
+  color: #422b63;
+  font-size: clamp(3rem, 7.5vw, 7rem);
+  letter-spacing: -0.025em;
+  max-width: 9ch;
+}
+
+.partnership-copy p {
+  max-width: 42ch;
+  color: #51485d;
+  font-size: clamp(1rem, 1.4vw, 1.125rem);
+  line-height: 1.6;
+  margin: 12px 0 0;
+}
+
+.partnership-copy h1 + p {
+  margin-top: 24px;
+}
+
+.partnership-copy strong {
+  color: #422b63;
+}
+
+.partnership-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.partnership-actions .button {
+  min-height: 48px;
+  justify-content: center;
+  font-size: 0.875rem;
+  border-radius: 10px;
+}
+
+.partnership-actions .primary {
+  background: #422b63;
+}
+
+.partnership-actions .primary:hover {
+  background: #33204d;
+}
+
+.partnership-secondary {
+  gap: 8px;
+  border: 1px solid #ded5e8;
+  background: #f0ebf5;
+  color: #51485d;
+}
+
+.partnership-secondary:disabled {
+  cursor: default;
+}
+
+.partnership-secondary:disabled:hover {
+  transform: none;
+}
+
+.partnership-secondary[href]:hover {
+  background: #e8deef;
+}
+
+.partnership-secondary span {
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.partnership-visual {
+  padding: 4px;
+  background: #faf9fc;
+  border: 1px solid #ded5e8;
+  border-radius: 14px;
+  box-shadow:
+    0 12px 28px rgb(66 43 99 / 10%),
+    0 2px 6px rgb(66 43 99 / 6%);
+}
+
+.partnership-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 800 / 533;
+  object-fit: contain;
+  border-radius: 9px;
+}
+
+.partnership-photo[hidden] {
+  display: none;
+}
+
+.partnership-brands {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px 56px;
+  justify-content: space-between;
+  padding-block: clamp(44px, 6vw, 80px);
+  background: #f0ebf5;
+}
+
+.partnership-brands::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 100%;
+  height: clamp(10px, 2vw, 24px);
+  border-radius: 64% 36% 0 0 / 100% 100% 0 0;
+  background: inherit;
+  pointer-events: none;
+}
+
+.partnership-brands h2 {
+  color: #422b63;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.partnership-invite {
+  margin: 8px 0 0;
+  color: #51485d;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.partnership-logo {
+  display: inline-flex;
+}
+
+.partnership-logo img {
+  display: block;
+  width: min(160px, 100%);
+  height: auto;
+}
+
+@media (max-width: 900px) {
+  .partnership-hero {
+    gap: 28px;
+  }
+
+  .partnership-actions .primary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 680px) {
+  .partnership-hero {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 36px;
+  }
+
+  .partnership-copy h1 {
+    font-size: clamp(3.25rem, 11vw, 4.75rem);
+  }
+
+  .partnership-copy .button {
+    flex: 1 1 auto;
+  }
+
+  .partnership-actions .primary {
+    flex-basis: 100%;
+  }
+
+  .partnership-brands {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+}
+
+/* Controle da sequência de fotos em Patrocínio. */
+.partnership-visual {
+  position: relative;
+}
+.slides-toggle {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  padding: 10px 14px;
+  border: 1px solid #ffffff70;
+  border-radius: 24px;
+  background: #241738e8;
+  color: white;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+.slides-toggle:focus-visible {
+  outline-color: white;
+  outline-offset: 2px;
+}

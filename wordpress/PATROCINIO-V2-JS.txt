@@ -1,0 +1,52 @@
+(() => {
+  function iniciar() {
+    const root = document.getElementById('ds-patrocinio');
+    if (!root || root.dataset.iniciado) return;
+    const photos = [...root.querySelectorAll('.ds-slide')];
+    const controls = root.querySelector('.ds-controls');
+    if (!controls || !photos.length) return;
+    root.dataset.iniciado = 'sim';
+    const counter = controls.querySelector('.ds-index');
+    const logo = root.querySelector('.ds-logo img');
+    if (logo) {
+      const fallback = () => logo.replaceWith('MAPIN 360º');
+      logo.addEventListener('error', fallback);
+      if (logo.complete && !logo.naturalWidth) fallback();
+    }
+    let index = 0, timer;
+    function show(step = 0) {
+      clearInterval(timer);
+      controls.hidden = photos.length < 2;
+      if (!photos.length) {
+        controls.closest('figure').hidden = true;
+        return;
+      }
+      index = (index + step + photos.length) % photos.length;
+      photos.forEach((photo, n) => photo.hidden = n !== index);
+      counter.textContent = (index + 1) + ' / ' + photos.length;
+      if (!document.hidden && photos.length > 1) {
+        timer = setInterval(() => show(1), 4500);
+      }
+    }
+    for (const photo of [...photos]) {
+      function skip() {
+        const n = photos.indexOf(photo);
+        if (n < 0) return;
+        photos.splice(n, 1);
+        photo.remove();
+        if (n < index) index--;
+        show();
+      }
+      photo.addEventListener('error', skip, {once:true});
+      if (photo.complete && !photo.naturalWidth) skip();
+    }
+    controls.addEventListener('click', e => {
+      const action = e.target.closest('button')?.dataset.action;
+      if (action === 'prev' || action === 'next') show(action === 'next' ? 1 : -1);
+    });
+    document.addEventListener('visibilitychange', () => show());
+    show();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar, {once:true});
+  else iniciar();
+})();

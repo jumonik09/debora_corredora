@@ -1,0 +1,31 @@
+<div id="ds-patrocinio" lang="pt-BR">
+<header><a class="ds-marca" href="https://deboraseixasrunning.com.br/home/" aria-label="Débora Seixas, início">DS <span>DÉBORA<br>SEIXAS</span></a><a href="https://deboraseixasrunning.com.br/home/">← Voltar ao início</a></header>
+<section class="ds-grid" aria-labelledby="ds-titulo">
+<div>
+<p class="ds-label">DÉBORA SEIXAS · PATROCÍNIO</p>
+<h1 id="ds-titulo">Patrocine <span>minha jornada</span></h1>
+<p>Meu próximo objetivo é representar Conceição do Mato Dentro na <strong>12ª La Misión Brasil</strong>, de <strong>11 a 15 de agosto de 2027</strong>, em Passa Quatro (MG).</p>
+<p>Busco marcas que queiram apoiar meus treinos e minha participação nessa corrida de montanha na Serra Fina.</p>
+<p>Quer conversar sobre uma parceria? Conte um pouco sobre sua marca e o que você tem em mente.</p>
+<div class="ds-actions"><a href="https://wa.me/5531983794444?text=Ol%C3%A1%2C%20D%C3%A9bora%21%20Gostaria%20de%20conversar%20sobre%20patroc%C3%ADnio.">Conversar pelo WhatsApp</a><a href="https://www.instagram.com/deb.seixas/">Instagram</a></div>
+</div>
+<figure aria-label="Fotos da trajetória de Débora" aria-roledescription="carrossel">
+<div id="ds-fotos">
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/lapinha-2026.jpg" alt="Débora Seixas sorrindo durante a corrida em Lapinha da Serra" width="800" height="1200" fetchpriority="high">
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/encontro-delas-2026-scaled.jpg" alt="Débora Seixas com o troféu de primeiro lugar no 30º Encontro Delas" width="800" height="1200" hidden>
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-galeria-26-scaled.jpg" alt="Débora Seixas com o número 572" width="800" height="1200" hidden>
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-galeria-19.jpg" alt="Débora Seixas sorrindo ao olhar o relógio" width="800" height="1200" hidden>
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-corrida-rosa-scaled.jpg" alt="Débora Seixas correndo de camiseta rosa com árvores ao fundo" width="800" height="1200" hidden>
+</div>
+<div class="ds-controls" hidden>
+<button type="button" data-action="prev" aria-controls="ds-fotos" aria-label="Foto anterior">←</button>
+<span class="ds-index">1 / 5</span>
+<button type="button" data-action="next" aria-controls="ds-fotos" aria-label="Próxima foto">→</button>
+</div>
+</figure>
+</section>
+<section class="ds-brands"><div><h2>Marcas que me patrocinam</h2><p>Sua marca pode ser a próxima a correr comigo.</p></div>
+<a class="ds-logo" href="https://mapin360.com/" target="_blank" rel="noopener" aria-label="Visitar o site da MAPIN 360º em nova aba">MAPIN 360º</a>
+</section>
+<footer><small>© 2026 Débora Seixas</small><div><a href="https://mapin360.com/">Criado por <strong>MAPIN 360º</strong></a><a href="https://deboraseixasrunning.com.br/politicadeprivacidade/">Política de Privacidade</a></div><a href="https://deboraseixasrunning.com.br/home/">Voltar ao início →</a></footer>
+</div>

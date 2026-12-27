@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Manrope:wght@400;600;700;800&display=swap');
+/* WordPress — somente a página de privacidade */
+body:has(#ds-privacidade) .wp-block-post-title,
+body:has(#ds-privacidade) .wp-site-blocks > :is(header,footer).wp-block-template-part {display:none!important}
+body:has(#ds-privacidade) :is(.wp-site-blocks,main.wp-block-group,.wp-block-group,.wp-block-post-content):has(#ds-privacidade),
+.wp-block-post-content > #ds-privacidade {margin:0!important;padding:0!important;width:100%!important;max-width:none!important}
+#ds-privacidade, #ds-privacidade * {box-sizing:border-box}
+#ds-privacidade {
+  --tinta:#422b63; --azul:#075985; --margem:max(5vw,calc((100% - 1200px)/2));
+  color:#32303b;background:#f7f7f5;font:400 1rem/1.75 Manrope,Arial,sans-serif;
+  overflow-wrap:anywhere;letter-spacing:normal;
+}
+#ds-privacidade a {color:var(--azul);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#ds-privacidade a:focus-visible {outline:3px solid #299abe;outline-offset:4px}
+#ds-privacidade header, #ds-privacidade footer {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px var(--margem);font-size:14px}
+#ds-privacidade header {border-bottom:1px solid #ddd9e3}
+#ds-privacidade header a, #ds-privacidade footer a {text-decoration:none}
+#ds-privacidade header a:hover, #ds-privacidade footer a:hover {text-decoration:underline}
+#ds-privacidade .ds-marca {color:#25282c;display:flex;align-items:center;gap:10px;font:800 42px/1 'Barlow Condensed',Impact,sans-serif;letter-spacing:-2px}
+#ds-privacidade .ds-marca span {border-right:4px solid var(--azul);padding-right:12px;font:800 10px/1.5 Manrope,Arial,sans-serif;letter-spacing:1px}
+#ds-privacidade article {max-width:830px;padding:clamp(32px,6vw,78px) clamp(18px,4vw,42px);margin:auto}
+#ds-privacidade :is(h1,h2) {color:var(--tinta);font-family:'Barlow Condensed',Impact,sans-serif;letter-spacing:-.015em;text-wrap:balance;line-height:1.05;margin:0}
+#ds-privacidade h1 {font-size:clamp(40px,8vw,78px);font-weight:800}
+#ds-privacidade h2 {font-weight:700;font-size:clamp(28px,4vw,36px)}
+#ds-privacidade p {font:inherit;margin:15px 0 0}
+#ds-privacidade section {border-top:1px solid #ded9e6;margin-top:34px;padding-top:28px}
+#ds-privacidade footer {background:#2d203d;color:white;padding-block:30px}
+#ds-privacidade footer a, #ds-privacidade footer small {color:inherit;font-size:13px}
+@media(max-width:680px){
+ #ds-privacidade footer {flex-direction:column;text-align:center;gap:10px}
+ #ds-privacidade header {font-size:13px;gap:8px}
+ #ds-privacidade .ds-marca {font-size:34px;gap:6px}
+ #ds-privacidade .ds-marca span {font-size:9px;padding-right:7px}
+}
+
+#ds-privacidade h1 em {font-style:normal;color:#075985}
+#ds-privacidade .ds-date {color:#60576e;font-size:13px;font-weight:600;margin-bottom:28px}
+#ds-privacidade .ds-contact {background:#eeeaf4;padding:clamp(18px,4vw,32px);border:0;border-radius:18px}
+#ds-privacidade .ds-contact-link {display:inline-block;background:#075985;color:white;text-decoration:none;border-radius:10px;padding:13px 16px;font-size:14px;text-align:center}
+#ds-privacidade .ds-contact-link:hover {background:#06466a}

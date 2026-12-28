@@ -2,6 +2,37 @@
   function iniciar() {
     const root = document.getElementById('ds-patrocinio');
     if (!root || root.dataset.iniciado) return;
+    const dias = root.querySelector('#ds-dias');
+    if (dias) {
+      const etapa = root.querySelector('#ds-etapa');
+      const inicio = Date.parse(root.querySelector('.ds-convite time').dateTime + 'T00:00:00Z');
+      const calendario = new Intl.DateTimeFormat('sv-SE', {
+        timeZone: 'America/Sao_Paulo', year: 'numeric', month: '2-digit', day: '2-digit'
+      });
+      let anterior;
+      function atualizarDias() {
+        const hoje = calendario.format(new Date());
+        if (anterior === hoje) return;
+        anterior = hoje;
+        const n = (inicio - Date.parse(hoje + 'T00:00:00Z')) / 86400000;
+        etapa.textContent = n > 0 ? 'Próxima prova' : n >= -4 ? 'Prova em andamento' : 'Prova realizada';
+        dias.textContent = n > 1 ? 'Faltam ' + n + ' dias' :
+          n === 1 ? 'Falta 1 dia' : n === 0 ? 'Começa hoje!' :
+          n === -4 ? 'Último dia' : n > -4 ? 'Até 15 de agosto' : 'Prova encerrada';
+        if (n > 0) {
+          const numero = document.createElement('b');
+          numero.textContent = n;
+          dias.replaceChildren(n === 1 ? 'Falta ' : 'Faltam ', numero, n === 1 ? ' dia' : ' dias');
+        }
+        dias.hidden = false;
+      }
+      function conferirData() {
+        atualizarDias();
+        setTimeout(conferirData, 60000 - Date.now() % 60000);
+      }
+      conferirData();
+      document.addEventListener('visibilitychange', atualizarDias);
+    }
     const photos = [...root.querySelectorAll('.ds-slide')];
     const controls = root.querySelector('.ds-controls');
     if (!controls || !photos.length) return;
@@ -11,41 +42,83 @@
     if (logo) {
       const fallback = () => logo.replaceWith('MAPIN 360º');
       logo.addEventListener('error', fallback);
-      if (logo.complete && !logo.naturalWidth) fallback();
-    }
-    let index = 0, timer;
-    function show(step = 0) {
-      clearInterval(timer);
-      controls.hidden = photos.length < 2;
-      if (!photos.length) {
-        controls.closest('figure').hidden = true;
-        return;
+      if (logo.complete) {
+        if (!logo.naturalWidth) fallback();
       }
-      index = (index + step + photos.length) % photos.length;
-      photos.forEach((photo, n) => photo.hidden = n !== index);
-      counter.textContent = (index + 1) + ' / ' + photos.length;
-      if (!document.hidden && photos.length > 1) {
-        timer = setInterval(() => show(1), 4500);
+    }
+    let current = photos[0], timer, moving = false;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function schedule() {
+      clearTimeout(timer);
+      if (document.hidden || photos.length < 2) return;
+      timer = setTimeout(() => change(1), 4500);
+    }
+    function refresh() {
+      controls.hidden = photos.length < 2;
+      controls.closest('figure').hidden = !photos.length;
+      if (!current) return;
+      current.hidden = false;
+      counter.textContent = (photos.indexOf(current) + 1) + ' / ' + photos.length;
+      const next = photos[(photos.indexOf(current) + 1) % photos.length];
+      next.loading = 'eager';
+    }
+    function discard(photo) {
+      const i = photos.indexOf(photo);
+      if (i < 0) return;
+      photos.splice(i, 1);
+      photo.remove();
+      if (photo === current) current = photos[i] || photos[0];
+      refresh();
+    }
+    async function change(direction) {
+      if (moving || photos.length < 2) return;
+      moving = true;
+      const previous = current;
+      const i = photos.indexOf(previous);
+      const next = photos[(i + direction + photos.length) % photos.length];
+      next.loading = 'eager';
+      try {
+        // Mantém a foto atual até a próxima estar pronta.
+        await next.decode();
+        if (document.hidden || previous !== current || !photos.includes(next)) return;
+        next.classList.add('ds-entrando');
+        next.hidden = false;
+        schedule();
+        if (!reduced.matches) {
+          const slide = next.animate([
+            {transform: 'translateX(' + direction * 100 + '%)'},
+            {transform: 'translateX(0)'}
+          ], {duration: 820, easing: 'cubic-bezier(.22,.72,.24,1)'});
+          await slide.finished.catch(() => {});
+        }
+        previous.hidden = true;
+        current = next;
+      } catch {
+        schedule();
+        if (next.naturalWidth) {
+          previous.hidden = true;
+          current = next;
+        } else discard(next);
+      } finally {
+        next.classList.remove('ds-entrando');
+        moving = false;
+        refresh();
+        if (current !== next) schedule();
       }
     }
     for (const photo of [...photos]) {
-      function skip() {
-        const n = photos.indexOf(photo);
-        if (n < 0) return;
-        photos.splice(n, 1);
-        photo.remove();
-        if (n < index) index--;
-        show();
+      photo.addEventListener('error', () => discard(photo), {once:true});
+      if (photo.complete) {
+        if (!photo.naturalWidth) discard(photo);
       }
-      photo.addEventListener('error', skip, {once:true});
-      if (photo.complete && !photo.naturalWidth) skip();
     }
     controls.addEventListener('click', e => {
       const action = e.target.closest('button')?.dataset.action;
-      if (action === 'prev' || action === 'next') show(action === 'next' ? 1 : -1);
+      if (action === 'prev' || action === 'next') change(action === 'next' ? 1 : -1);
     });
-    document.addEventListener('visibilitychange', () => show());
-    show();
+    document.addEventListener('visibilitychange', schedule);
+    refresh();
+    schedule();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar, {once:true});
   else iniciar();

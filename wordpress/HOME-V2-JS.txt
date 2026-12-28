@@ -95,12 +95,23 @@ function iniciarDeboraV2() {
   const visible = new Set();
   const pausedByUser = new WeakSet();
 
+  const aboutVideo = root.querySelector('.about-video');
+  let trySound = Boolean(aboutVideo);
+  if (aboutVideo) {
+    aboutVideo.autoplay = false;
+    aboutVideo.pause();
+  }
+
   function syncPlayback(video) {
     if (document.hidden || !visible.has(video)) {
       video.pause();
       return;
     }
     if (pausedByUser.has(video) || !video.paused) return;
+    if (trySound && video === aboutVideo) {
+      trySound = false;
+      video.muted = false;
+    }
     video.play().catch((error) => {
       if (error.name !== 'NotAllowedError' || video.muted ||
           document.hidden || !visible.has(video) || pausedByUser.has(video)) return;
@@ -151,6 +162,58 @@ function iniciarDeboraV2() {
     journeyGallery.addEventListener('scroll', updateJourneyControls, { passive: true });
     window.addEventListener('resize', updateJourneyControls);
     updateJourneyControls();
+
+    // Avança somente enquanto a galeria estiver visível no celular.
+    const mobile = window.matchMedia('(max-width: 700px) and (prefers-reduced-motion: no-preference)');
+    const clips = [...journeyGallery.querySelectorAll('video')];
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.setAttribute('aria-controls', journeyGallery.id);
+    let stopped = false, inView = false, touching = false, timer;
+    function schedule() {
+      clearTimeout(timer);
+      toggle.style.display = mobile.matches ? 'grid' : 'none';
+      if (!mobile.matches || !inView || document.hidden || touching || stopped || journeyControls.hidden) return;
+      if (document.fullscreenElement || clips.some(v => v.webkitDisplayingFullscreen)) return;
+      if (clips.some(v => visible.has(v) && (pausedByUser.has(v) || !v.muted))) return;
+      timer = setTimeout(() => {
+        if (nextVideo.disabled) journeyGallery.scrollTo({left: 0, behavior: 'smooth'});
+        else scrollJourney(1);
+        schedule();
+      }, 6000);
+    }
+    function updateToggle() {
+      toggle.textContent = stopped ? '▶' : 'Ⅱ';
+      toggle.setAttribute('aria-label', stopped ? 'Retomar avanço automático' : 'Pausar avanço automático');
+      schedule();
+    }
+    toggle.addEventListener('click', () => {
+      stopped = !stopped;
+      updateToggle();
+    });
+    if (playback) {
+      journeyControls.insertBefore(toggle, nextVideo);
+      updateToggle();
+      new IntersectionObserver(([entry]) => {
+        inView = entry.intersectionRatio >= 0.45;
+        schedule();
+      }, {threshold: 0.45}).observe(journeyGallery);
+      journeyGallery.addEventListener('touchstart', () => { touching = true; schedule(); }, {passive:true});
+      for (const event of ['touchend', 'touchcancel']) {
+        journeyGallery.addEventListener(event, () => { touching = false; schedule(); }, {passive:true});
+      }
+      journeyGallery.addEventListener('scroll', schedule, {passive:true});
+      journeyControls.addEventListener('click', schedule);
+      for (const clip of clips) {
+        for (const event of ['pause', 'play', 'volumechange', 'webkitbeginfullscreen', 'webkitendfullscreen']) {
+          clip.addEventListener(event, schedule);
+        }
+      }
+      window.addEventListener('resize', schedule);
+      mobile.addEventListener?.('change', schedule);
+      document.addEventListener('visibilitychange', schedule);
+      document.addEventListener('fullscreenchange', schedule);
+    }
   }
 
   document.getElementById('year').textContent = new Date().getFullYear();
@@ -174,8 +237,6 @@ function iniciarDeboraV2() {
     hero.addEventListener('pointerleave', resetFinishOffset);
   }
 
-  const aboutVideo = root.querySelector('.about-video');
-
   const aboutVideoPlay = root.querySelector('.about-video-play');
 
   if (aboutVideo && aboutVideoPlay) {
@@ -185,10 +246,11 @@ function iniciarDeboraV2() {
     aboutVideo.addEventListener('volumechange', updateSoundButton);
     updateSoundButton();
     aboutVideoPlay.addEventListener('click', () => {
-      aboutVideo.currentTime = 0;
+      trySound = false;
       aboutVideo.muted = false;
       aboutVideo.focus({ preventScroll: true });
       aboutVideo.play().catch(() => {
+        aboutVideo.muted = true;
         aboutVideo.focus();
       });
     });

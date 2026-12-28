@@ -1,0 +1,6 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Títulos do SureRank</title>
+<style>body{max-width:720px;margin:6vh auto;padding:0 5%;font:17px/1.5 system-ui;background:#f7f7f5;color:#362649}section{margin:22px 0;padding:20px;background:white;border-radius:14px;border-top:3px solid #075985}h2{margin:0;font-size:22px}button{background:#075985;color:white;font:inherit;border:none;border-radius:9px;padding:10px 16px;cursor:pointer}span{margin-left:10px}</style>
+<h1>SureRank · Títulos de busca</h1>Em cada página, substitua apenas o campo <b>Título do motor de busca</b> e salve.
+<section><h2>1. Política de Privacidade</h2><p>Política de Privacidade | Débora Seixas</p><button>Copiar título de Privacidade</button><span role="status"></span></section>
+<section><h2>2. Patrocínio</h2><p>Patrocine Débora Seixas | Corrida de Rua e Montanha</p><button>Copiar título de Patrocínio</button><span role="status"></span></section>
+<script>document.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const el=b.previousElementSibling,m=b.nextElementSibling;document.querySelectorAll('span').forEach(s=>s.textContent='');try{await navigator.clipboard.writeText(el.textContent);m.textContent='Copiado ✓'}catch{getSelection().selectAllChildren(el);m.textContent='Pressione ⌘C'}})</script></html>

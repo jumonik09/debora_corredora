@@ -1,0 +1,7 @@
+add_filter( 'aioseo_disable', function ( $disabled ) {
+    if ( is_admin() || ! did_action( 'wp' ) ) {
+        return $disabled;
+    }
+
+    return $disabled || is_front_page() || is_page( array( 'patrocinio', 'politicadeprivacidade' ) );
+} );

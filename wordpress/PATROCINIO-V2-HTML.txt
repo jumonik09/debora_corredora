@@ -4,28 +4,46 @@
 <div>
 <p class="ds-label">DÉBORA SEIXAS · PATROCÍNIO</p>
 <h1 id="ds-titulo">Patrocine <span>minha jornada</span></h1>
-<p>Meu próximo objetivo é representar Conceição do Mato Dentro na <strong>12ª La Misión Brasil</strong>, de <strong>11 a 15 de agosto de 2027</strong>, em Passa Quatro (MG).</p>
-<p>Busco marcas que queiram apoiar meus treinos e minha participação nessa corrida de montanha na Serra Fina.</p>
-<p>Quer conversar sobre uma parceria? Conte um pouco sobre sua marca e o que você tem em mente.</p>
+<p>Em agosto, quero levar o nome de Conceição do Mato Dentro às trilhas da Serra Fina. Busco parceiros para apoiar meus treinos e minha participação na prova.</p>
+<section class="ds-convite" aria-labelledby="ds-prova">
+<div class="ds-dedicatoria"><span class="ds-selo" aria-hidden="true">DS</span><span>Um convite especial para sua marca</span></div>
+<div class="ds-corpo">
+<svg class="ds-serra" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#edf2f1" stroke="#dbe5e5" d="M0 85 42 75 78 80 156 51 179 55 215 36 225 39 252 23 267 28 282 20 336 48 350 39 400 14V100H0Z"/>
+<path fill="#e3ecee" stroke="#d2e0e4" d="M0 92 78 90 157 70 198 78 262 48 284 56 312 41 331 47 353 32 400 61V100H0Z"/>
+<path fill="#d8e5e8" d="M0 100 146 91 193 84 211 86 277 68 301 71 400 40V100Z"/>
+</svg>
+<span id="ds-etapa">Próxima prova</span>
+<h2 id="ds-prova">La Misión Brasil</h2>
+<div class="ds-dados"><strong><time datetime="2027-08-11">11</time> a 15 de agosto de 2027</strong><br>Passa Quatro, MG · 12ª edição</div>
+<a href="https://www.lamisionbrasil.com.br/a-prova/">Sobre a prova ↗</a>
+</div>
+<div class="ds-canhoto"><strong id="ds-dias" aria-live="polite" hidden></strong></div>
+</section>
+<p class="ds-mensagem">Quero levar sua marca comigo, dos primeiros passos até a linha de chegada.</p>
+<p class="ds-assina">Débora Seixas</p>
 <div class="ds-actions"><a href="https://wa.me/5531983794444?text=Ol%C3%A1%2C%20D%C3%A9bora%21%20Gostaria%20de%20conversar%20sobre%20patroc%C3%ADnio.">Conversar pelo WhatsApp</a><a href="https://www.instagram.com/deb.seixas/">Instagram</a></div>
 </div>
 <figure aria-label="Fotos da trajetória de Débora" aria-roledescription="carrossel">
 <div id="ds-fotos">
-<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/lapinha-2026.jpg" alt="Débora Seixas sorrindo durante a corrida em Lapinha da Serra" width="800" height="1200" fetchpriority="high">
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/sao-silvestre-100-scaled.jpg" alt="Débora de braços abertos na 100ª São Silvestre" width="800" height="1200" fetchpriority="high">
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/lapinha-2026.jpg" alt="Débora Seixas sorrindo durante a corrida em Lapinha da Serra" width="800" height="1200" hidden>
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/macacos-trilha-2026-scaled.jpg" alt="Débora correndo por uma trilha entre árvores em Macacos" width="800" height="1200" hidden>
 <img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/encontro-delas-2026-scaled.jpg" alt="Débora Seixas com o troféu de primeiro lugar no 30º Encontro Delas" width="800" height="1200" hidden>
 <img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-galeria-26-scaled.jpg" alt="Débora Seixas com o número 572" width="800" height="1200" hidden>
+<img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-galeria-27-scaled.jpg" alt="Débora correndo entre as rochas em Milho Verde" width="800" height="1200" hidden>
 <img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-galeria-19.jpg" alt="Débora Seixas sorrindo ao olhar o relógio" width="800" height="1200" hidden>
 <img class="ds-slide" src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/debora-corrida-rosa-scaled.jpg" alt="Débora Seixas correndo de camiseta rosa com árvores ao fundo" width="800" height="1200" hidden>
 </div>
 <div class="ds-controls" hidden>
 <button type="button" data-action="prev" aria-controls="ds-fotos" aria-label="Foto anterior">←</button>
-<span class="ds-index">1 / 5</span>
+<span class="ds-index">1 / 8</span>
 <button type="button" data-action="next" aria-controls="ds-fotos" aria-label="Próxima foto">→</button>
 </div>
 </figure>
 </section>
 <section class="ds-brands"><div><h2>Marcas que me patrocinam</h2><p>Sua marca pode ser a próxima a correr comigo.</p></div>
-<a class="ds-logo" href="https://mapin360.com/" target="_blank" rel="noopener" aria-label="Visitar o site da MAPIN 360º em nova aba">MAPIN 360º</a>
+<a class="ds-logo" href="https://mapin360.com/" target="_blank" rel="noopener" aria-label="Visitar o site da MAPIN 360º em nova aba"><img src="https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/mapin360-logo.png" alt="MAPIN 360º" width="300" height="102"></a>
 </section>
 <footer><small>© 2026 Débora Seixas</small><div><a href="https://mapin360.com/">Criado por <strong>MAPIN 360º</strong></a><a href="https://deboraseixasrunning.com.br/politicadeprivacidade/">Política de Privacidade</a></div><a href="https://deboraseixasrunning.com.br/home/">Voltar ao início →</a></footer>
 </div>

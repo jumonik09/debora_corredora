@@ -1,0 +1,50 @@
+<div id="ds-privacidade" lang="pt-BR">
+<header><a class="ds-marca" href="https://deboraseixasrunning.com.br/home/" aria-label="Débora Seixas, início">DS <span>DÉBORA<br>SEIXAS</span></a><a href="https://deboraseixasrunning.com.br/home/">← Voltar ao início</a></header>
+<article><h1>Política de <em>Privacidade</em></h1>
+        <p class="ds-date">Atualizada em 26 de dezembro de 2026</p>
+        <p>Você pode conhecer minha trajetória, ver fotos e assistir aos vídeos sem criar uma conta. Eu sou Débora Seixas, responsável pelo site e pelo tratamento das informações que recebo pelos canais de contato indicados aqui.</p>
+
+        <section>
+            <h2>Navegação no site</h2>
+            <p>Quando você abre uma página ou reproduz um vídeo, seu navegador solicita arquivos ao servidor. Para entregar o conteúdo, investigar falhas e evitar abusos, podem ser tratados dados como endereço IP, recurso solicitado, horário e informações sobre o navegador.</p>
+            <p>O site é hospedado pela Hostinger. Para entregar as páginas e proteger o serviço, a hospedagem pode processar dados técnicos de acesso, como endereço IP e horário da solicitação. Consulte o <a href="https://www.hostinger.com/br/legal/contrato-de-hospedagem">contrato de hospedagem da Hostinger</a> para mais informações.</p>
+        </section>
+
+        <section>
+            <h2>Contato e propostas de patrocínio</h2>
+            <p>Ao entrar em contato pelo WhatsApp ou Instagram, você pode compartilhar dados como nome, número de telefone, perfil e informações sobre sua empresa ou proposta. Uso essas informações para responder ao contato, avaliar a proposta e dar continuidade às tratativas solicitadas.</p>
+            <p>Quando você solicita uma negociação, o uso dessas informações pode ser necessário para preparar ou executar um contrato. As informações de contato podem ser conservadas pelo tempo necessário para conduzir a conversa, acompanhar a proposta ou cumprir obrigações legais aplicáveis.</p>
+        </section>
+
+        <section>
+            <h2>Cookies e preferências</h2>
+            <p>Cookies são pequenos arquivos que o navegador pode armazenar no seu dispositivo. Dependendo da configuração do WordPress e dos serviços instalados, eles podem manter sessões e lembrar preferências. Você pode consultar, bloquear ou excluir cookies nas configurações do navegador. Algumas funções podem ser afetadas.</p>
+        </section>
+
+        <section>
+            <h2>Google Analytics</h2>
+            <p>O uso do Google Analytics está previsto para uma etapa futura. A intenção é entender quais páginas recebem mais visitas, como as pessoas chegam ao site e quais conteúdos despertam mais interesse.</p>
+            <p>Quando o serviço for ativado, conforme a configuração e as preferências de privacidade aplicáveis, o Google poderá receber informações sobre páginas visitadas, interações, origem do acesso, navegador e tipo de dispositivo. O serviço pode usar cookies, como o <code>_ga</code>, para distinguir visitantes e sessões.</p>
+            <p>Consulte a <a href="https://support.google.com/analytics/answer/11397207?hl=pt-BR">documentação do Google sobre cookies do Analytics</a> e a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.</p>
+        </section>
+
+        <section>
+            <h2>Serviços externos e compartilhamento</h2>
+            <p>A página inicial carrega também um recurso da Hostinger Reach. Para fornecer esses recursos, prestadores de tecnologia podem receber dados técnicos da conexão. Alguns fornecedores podem processar dados fora do Brasil. Informações também podem ser compartilhadas com autoridades quando houver obrigação legal.</p>
+            <p>As páginas carregam fontes do Google Fonts, o que envolve uma conexão com os servidores do Google. Ao abrir links para WhatsApp, Instagram ou outros sites, o tratamento realizado por esses serviços segue as respectivas políticas de privacidade.</p>
+        </section>
+
+        <section>
+            <h2>Seus direitos e como entrar em contato</h2>
+            <p>Você pode solicitar confirmação do tratamento, acesso aos seus dados, correção de informações e, quando aplicável, exclusão ou bloqueio de dados, entre os demais direitos previstos no artigo 18 da <a href="https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-normaatualizada-pl.html">Lei Geral de Proteção de Dados Pessoais (LGPD)</a>. Quando aplicável, você também pode revogar o consentimento e pedir informações sobre o compartilhamento dos seus dados.</p>
+            <p>Para fazer um pedido, indique o canal e a data aproximada do contato. Se a solicitação envolver uma foto ou um vídeo, informe a prova ou o trecho em que aparece. Posso pedir informações adicionais para confirmar sua identidade.</p>
+            <p>Guarde o registro da conversa. Se o pedido não for atendido, consulte as <a href="https://www.gov.br/anpd/pt-br/fluxo-da-peticao-do-titular">orientações da ANPD sobre a petição de titular</a>.</p>
+        </section>
+        <section class="ds-contact">
+            <h2>Fale comigo sobre privacidade</h2>
+            <p>Envie uma dúvida ou solicitação diretamente para mim.</p>
+            <p><a class="ds-contact-link" href="https://wa.me/5531983794444?text=Ol%C3%A1%2C%20D%C3%A9bora%21%20Quero%20falar%20sobre%20privacidade.">WhatsApp · (31) 98379-4444</a></p>
+        </section>
+    </article>
+<footer><small>© 2026 Débora Seixas</small><a href="https://mapin360.com/" target="_blank" rel="noopener">Criado por <strong>MAPIN 360º</strong></a><a href="https://deboraseixasrunning.com.br/home/">Voltar ao início →</a></footer>
+</div>

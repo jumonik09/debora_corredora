@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WPCode · Débora Seixas</title>
+<style>*{box-sizing:border-box}body{max-width:800px;margin:32px auto;padding:0 20px 40px;background:#f7f7f5;color:#302442;font:16px/1.55 system-ui}small{font-weight:750;color:#075985;letter-spacing:.12em}h1,h2{line-height:1.18}h1{margin:10px 0}h2{font-size:20px;margin-top:0}section{background:white;padding:22px;border-radius:14px;margin:16px 0;border:1px solid #e1dfe6}button{background:#075985;color:white;padding:10px 17px;border:none;border-radius:9px;font:inherit;cursor:pointer}input,textarea{display:block;width:100%;padding:12px;margin:12px 0;background:#f6f8fb;border:1px solid #c8d3df;border-radius:8px;font:15px/1.5 monospace}input{font-family:inherit}textarea{height:230px}aside{padding:18px;border-left:4px solid #b98936;background:#fff6df}a{color:#075985}span{margin-left:10px}</style>
+<small>DÉBORA SEIXAS · WORDPRESS</small><h1>Configurar o WPCode</h1>
+<p>O objetivo é deixar o SureRank publicar os metadados da Home, de Patrocínio e da Política de Privacidade, mantendo os dois plugins ativos.</p>
+<section><h2>1. Crie um novo snippet</h2>Abra <b>WPCode → Adicionar snippet</b>. Escolha <b>Adicionar seu código personalizado (Novo snippet)</b> e selecione <b>Snippet PHP</b>.</section>
+<section><h2>2. Preencha o título</h2><input aria-label="Título" readonly value="Controle de duplicidade SEO"><button>Copiar título</button><span role="status"></span></section>
+<section><h2>3. Cole o código no editor PHP</h2>Use ⌘ + V no editor do WPCode. Não acrescente outra abertura <code>&lt;?php</code>.<textarea aria-label="Código PHP" readonly spellcheck="false">add_filter( 'aioseo_disable', function ( $disabled ) {
+    if ( is_admin() || ! did_action( 'wp' ) ) {
+        return $disabled;
+    }
+
+    return $disabled || is_front_page() || is_page( array( 'patrocinio', 'politicadeprivacidade' ) );
+} );
+</textarea><button>Copiar código PHP</button><span role="status"></span></section>
+<section><h2>4. Configure a inserção</h2>Em <b>Método de inserção</b>, selecione <b>Inserção automática</b>. Em <b>Localização</b>, escolha <b>Executar em todos os lugares (Run Everywhere)</b>.</section>
+<aside><b>5. Salve como inativo.</b> Mantenha a chave em “Inativo” e clique em “Salvar snippet”. Envie uma captura da configuração para conferirmos antes da ativação.</aside>
+<p>O código foi testado em uma simulação local. Depois de ativar, vamos limpar o cache e conferir as três páginas e o <a href="https://deboraseixasrunning.com.br/sitemap.xml">sitemap</a>. Se houver problema, desative este snippet.</p>
+<a href="https://aioseo.com/docs/aioseo_disable/">Documentação do filtro do AIOSEO</a>
+<script>document.querySelectorAll('button').forEach(b=>b.onclick=async()=>{const t=b.previousElementSibling,m=b.nextElementSibling;t.select();let ok=false;try{await navigator.clipboard.writeText(t.value);ok=true}catch{ok=document.execCommand('copy')}m.textContent=ok?'Copiado ✓':'Pressione ⌘ + C';setTimeout(()=>m.textContent='',3000)})</script></html>

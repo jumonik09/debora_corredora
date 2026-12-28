@@ -20,3 +20,7 @@ Conferir os arquivos, gravar os quatro links como padrão no painel e atualizar 
 Testar e abrir o painel para copiar as três abas do bloco HTML de Patrocínio. Não substituir o HTML publicado pelo arquivo provisório com cinco fotos. Preservar a Home e o CSS global. Depois de salvar no WordPress, verificar https://deboraseixasrunning.com.br/patrocinio/.
 
 Ainda ficaram para depois a abertura com seis fotos da Home, revisão geral, SEO e Google Analytics com revisão da política e das preferências de cookies.
+
+## Pausa para restaurar a Home V2
+
+Na última consulta, as quatro mídias ainda não apareciam na biblioteca pública. Ao retomar, consultar novamente /wp-json/wp/v2/media?per_page=100&_fields=source_url e recuperar os links automaticamente após o envio. Patrocínio sem alterações nesta etapa.

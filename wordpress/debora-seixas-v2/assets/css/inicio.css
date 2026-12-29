@@ -1917,7 +1917,7 @@ dialog {
 .award-2026 a {color:#70521d; text-decoration:underline; text-underline-offset:4px; font-size:14px; font-weight:700}
 
 .tone-filters {position:absolute}
-.race-photo[data-prova="40"] { --photo-ratio: 2784 / 4176; }
+.race-photo[data-prova="41"] { --photo-ratio: 2784 / 4176; }
 .race-photo[data-prova="32"] { --photo-ratio: 1600 / 2400; }
 .race-photo[data-prova="26"] { --photo-ratio: 1933 / 2900; }
 .race-photo[data-prova="23"] { --photo-ratio: 2000 / 3000; }

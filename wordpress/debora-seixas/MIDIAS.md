@@ -10,15 +10,16 @@ Algumas fotos são ilustrativas e foram tiradas em outra prova. O nome do marco 
 
 | Marco | Data | Prova | Arquivo | Original | Observação e texto alternativo |
 |---|---|---|---|---|---|
-| 42 | 06/12/2026 | 27ª Volta Internacional da Pampulha | `pampulha-2026.jpg` | 2336 × 3504 | Débora Seixas correndo na 27ª Volta Internacional da Pampulha |
-| 41 | 17/10/2026 | Brou Espinhaço Trail 2026 | `espinhaco-chegada-2026.jpg` | 2398 × 3600 | Débora Seixas sorrindo e cumprimentando a equipe na chegada da Brou Espinhaço Trail 2026 |
-| 40 | 11/10/2026 | 30º Encontro Delas | `encontro-delas-2026.jpg` | 2784 × 4176 | Débora Seixas com o troféu de primeiro lugar no 30º Encontro Delas |
-| 39 | 26/09/2026 | Kmon Ride Mato Dentro Outdoor Festival - Trail | `kmon-mato-dentro-2026.jpg` | 4000 × 6000 | Débora Seixas de braços erguidos no Kmon Ride Mato Dentro Outdoor Festival |
-| 38 | 11/09/2026 | Ultra Brou Arraial d’Ajuda 2026 | `arraial-praia-2026.jpg` | 3000 × 2000 | Débora Seixas correndo na praia de Arraial d’Ajuda, com o mar ao fundo |
-| 37 | 29/08/2026 | Brail Trail Macacos 2026 | `macacos-trilha-2026.jpg` | 2667 × 4000 | Débora Seixas correndo em uma trilha entre as árvores em Macacos |
-| 36 | 15/08/2026 | Brou Trail Run Mariana 2026 | `08_2026(2).jpg` | 2700 × 1800 | Débora Seixas correndo na trilha sob chuva durante a Brou Trail Run Mariana 2026 |
-| 35 | 25/07/2026 | XTERRA Mina de Águas Claras 2026 | `debora-galeria-35.jpg` | 3000 × 2000 | Débora Seixas saltando sobre as pedras |
-| 34 | 18/07/2026 | Brou Trail Casa Branca 2026 | `casa-branca-2026.jpg` | 2656 × 3984 | Débora Seixas correndo na trilha de Casa Branca em foto preto e branco |
+| 43 | 06/12/2026 | 27ª Volta Internacional da Pampulha | `pampulha-2026.jpg` | 2336 × 3504 | Débora Seixas correndo na 27ª Volta Internacional da Pampulha |
+| 42 | 17/10/2026 | Brou Espinhaço Trail 2026 | `espinhaco-chegada-2026.jpg` | 2398 × 3600 | Débora Seixas sorrindo e cumprimentando a equipe na chegada da Brou Espinhaço Trail 2026 |
+| 41 | 11/10/2026 | 30º Encontro Delas | `encontro-delas-2026.jpg` | 2784 × 4176 | Débora Seixas com o troféu de primeiro lugar no 30º Encontro Delas |
+| 40 | 26/09/2026 | Kmon Ride Mato Dentro Outdoor Festival - Trail | `kmon-mato-dentro-2026.jpg` | 4000 × 6000 | Débora Seixas de braços erguidos no Kmon Ride Mato Dentro Outdoor Festival |
+| 39 | 11/09/2026 | Ultra Brou Arraial d’Ajuda 2026 | `arraial-praia-2026.jpg` | 3000 × 2000 | Débora Seixas correndo na praia de Arraial d’Ajuda, com o mar ao fundo |
+| 38 | 29/08/2026 | Brail Trail Macacos 2026 | `macacos-trilha-2026.jpg` | 2667 × 4000 | Débora Seixas correndo em uma trilha entre as árvores em Macacos |
+| 37 | 15/08/2026 | Brou Trail Run Mariana 2026 | `08_2026(2).jpg` | 2700 × 1800 | Débora Seixas correndo na trilha sob chuva durante a Brou Trail Run Mariana 2026 |
+| 36 | 25/07/2026 | XTERRA Mina de Águas Claras 2026 | `debora-galeria-35.jpg` | 3000 × 2000 | Débora Seixas saltando sobre as pedras |
+| 35 | 18/07/2026 | Brou Trail Casa Branca 2026 | `casa-branca-2026.jpg` | 2656 × 3984 | Débora Seixas correndo na trilha de Casa Branca em foto preto e branco |
+| 34 | 23/05/2026 | WTR Arraial do Cabo 2026 | — | — | Sem foto |
 | 33 | 17/05/2026 | Maratona Oficial de Belo Horizonte | `debora-galeria-33.jpg` | 2000 × 3000 | Débora Seixas correndo entre outros atletas |
 | 32 | 26/04/2026 | Circuito de Corridas de Santana do Riacho | `lapinha-2026.jpg` | 1600 × 2400 | Débora Seixas sorrindo durante a corrida em Lapinha da Serra |
 | 31 | 29/03/2026 | Corrida Supermercados BH 2026 | `supermercados-bh-2026.jpg` | 2656 × 3984 | Débora Seixas correndo na Corrida Supermercados BH |

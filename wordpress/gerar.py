@@ -80,6 +80,9 @@ for slug, filename in PAGES.items():
             num = re.search('timeline-number"[^>]*>([0-9]+)', entry)[1]
             date = re.search('<time[^>]*>(.*?)</time>', entry)[1]
             race = unescape(re.search('<h4>(.*?)</h4>', entry)[1])
+            if '<img ' not in entry and 'id="wtr-arraial-2026"' in entry:
+                guide.append(f'| {num} | {date} | {race} | — | — | Sem foto |')
+                continue
             img = re.search('<img [^>]+>', entry)[0]
             src = re.search('src="([^"]+)"', img)[1]
             w, h = re.search('width="(\\d+)" height="(\\d+)"', img).groups()

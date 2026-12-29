@@ -8,11 +8,11 @@ A imagem premio-2026.jpeg é uma captura de tela de 738 × 1600. A classe .award
 
 ## Primeiros lugares
 
-São seis fotos em 42 provas. O prêmio é separado. A prova 23 usa uma imagem de praia ilustrativa. Confira a correspondência com Monte Carmelo antes de publicar.
+A trajetória reúne 43 provas e 13 fotos. A prova 34, WTR Arraial do Cabo, ainda está sem foto. O prêmio é separado. A prova 23 usa uma imagem de praia ilustrativa. Confira a correspondência com Monte Carmelo antes de publicar.
 
 Procure o comentário FOTO pelo número em inicio.html. Atualize src, alt, width e height e ajuste --photo-ratio no seletor data-prova correspondente em assets/css/inicio.css. O atributo data-tone aplica o filtro indicado e pode ser removido.
 
-- 40 · 30º Encontro Delas · encontro-delas-2026.jpg
+- 41 · 30º Encontro Delas · encontro-delas-2026.jpg
 - 32 · Circuito de Corridas de Santana do Riacho · lapinha-2026.jpg
 - 26 · 1ª Corrida da Roça · debora-galeria-26.jpg
 - 23 · Desafio Brou (Monte Carmelo) · arraial-beira-mar.jpg

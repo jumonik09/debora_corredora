@@ -2,6 +2,73 @@
 (() => {
   document.documentElement.classList.add('js-ready');
 
+  // Certificado da maratona
+  const certificate = document.querySelector('[data-certificate]');
+  if (certificate && !certificate.dataset.zoomReady) {
+    certificate.dataset.zoomReady = '1';
+    const viewer = document.createElement('dialog');
+    viewer.setAttribute('aria-label', 'Certificado da Maratona de Belo Horizonte');
+    viewer.style.cssText = 'position:fixed;inset:0;margin:auto;width:min(94vw,112vh,1080px);max-width:94vw;max-height:94dvh;padding:0;border:1px solid #ffffff80;border-radius:16px;background:white;box-shadow:0 20px 70px #160d3055;overflow:hidden';
+    const bar = document.createElement('div');
+    bar.style.cssText = 'display:flex;align-items:center;justify-content:space-between;padding:6px 10px 6px 18px;background:#f8f6fb;color:#533276;font:600 14px/1.4 system-ui;border-bottom:1px solid #eee8f3';
+    bar.textContent = 'Certificado de desempenho';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Fechar certificado');
+    close.textContent = '×';
+    close.style.cssText = 'display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;padding:0;background:#ede7f5;color:#533276;cursor:pointer;font:24px/1 system-ui';
+    const pane = document.createElement('div');
+    pane.style.cssText = 'overflow:auto;max-height:calc(92dvh - 56px);overscroll-behavior:contain';
+    const image = certificate.querySelector('img').cloneNode();
+    image.loading = 'eager';
+    image.style.cssText = 'display:block;width:100%;max-width:none;height:auto;cursor:zoom-in';
+    bar.append(close);
+    pane.append(image);
+    viewer.append(bar, pane);
+    document.body.append(viewer);
+    let hover = false;
+    let origin;
+    let avoidReopen = false;
+    function showCertificate(onHover) {
+      if (viewer.open) return;
+      hover = onHover;
+      origin = certificate.getBoundingClientRect();
+      image.style.width = '100%';
+      image.style.cursor = 'zoom-in';
+      viewer.showModal();
+      pane.scrollTo(0, 0);
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        viewer.animate([{opacity:0, transform:'scale(.98)'}, {opacity:1, transform:'scale(1)'}], {duration:160});
+      }
+    }
+    function dismiss() {
+      avoidReopen = true;
+      viewer.close();
+      setTimeout(() => { avoidReopen = false; }, 350);
+    }
+    certificate.addEventListener('pointerenter', e => {
+      if (!avoidReopen && e.pointerType === 'mouse' && matchMedia('(hover:hover)').matches) showCertificate(true);
+    });
+    certificate.addEventListener('click', () => showCertificate(false));
+    certificate.closest('li').querySelector('[data-view-certificate]')?.addEventListener('click', () => showCertificate(false));
+    viewer.addEventListener('pointermove', e => {
+      if (!hover || e.pointerType !== 'mouse') return;
+      const inside = box => e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top && e.clientY <= box.bottom;
+      if (!inside(origin) && !inside(viewer.getBoundingClientRect())) dismiss();
+    });
+    viewer.addEventListener('click', e => { if (e.target === viewer) dismiss(); });
+    viewer.addEventListener('cancel', e => { e.preventDefault(); dismiss(); });
+    close.addEventListener('click', dismiss);
+    image.addEventListener('click', e => {
+      const rect = image.getBoundingClientRect();
+      const enlarge = image.style.width === '100%';
+      image.style.width = enlarge ? 'max(165%, 850px)' : '100%';
+      image.style.cursor = enlarge ? 'zoom-out' : 'zoom-in';
+      pane.scrollTo((e.clientX - rect.left) / rect.width * image.clientWidth - pane.clientWidth / 2,
+                    (e.clientY - rect.top) / rect.height * image.clientHeight - pane.clientHeight / 2);
+    });
+  }
+
   const siteOpening = document.querySelector('.site-opening');
   if (
     siteOpening &&

@@ -49,7 +49,7 @@
                 <div class="about-copy">
                     <p class="intro">Sou Débora Seixas.</p>
 
-                    <p class="about-story">Represento Conceição do Mato Dentro desde os 11 anos, quando jogava handebol. Comecei a correr em janeiro de 2020 e disputei minha primeira prova em outubro de 2022. Em 2024, criei a equipe de corrida CMD Runners em Conceição do Mato Dentro (MG).</p>
+                    <p class="about-story">Represento Conceição do Mato Dentro desde os 11 anos, quando jogava handebol. Comecei a correr em janeiro de 2020 e disputei minha primeira prova em outubro de 2022. Em 27 de outubro de 2024, fundei a CMD Runners em Conceição do Mato Dentro (MG). Hoje, nossa equipe reúne cerca de 150 corredores ativos.</p>
 
                     <p class="about-story">Hoje, corro pela minha cidade no asfalto e nas trilhas.</p>
 

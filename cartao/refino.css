@@ -1,0 +1,72 @@
+h1{font-family:"Baskerville","Palatino Linotype",Georgia,serif;letter-spacing:-.045em;font-size:13cqw;margin-bottom:3.7cqw}
+h1 i{font-weight:400;letter-spacing:-.035em}
+.serra h1{line-height:.93;font-size:16.5cqw;margin-bottom:4cqw}
+.serra h1 i{display:block;margin-left:7cqw}
+.serra header{top:6.5%;left:8%;text-shadow:0 2px 14px #112b4244}
+header small{font-size:2.55cqw;letter-spacing:.135em}
+header b{display:inline-block;font-size:0;vertical-align:middle;width:6cqw;height:1px;background:currentColor;margin:0 1.4cqw}
+main.praia:before{background:linear-gradient(transparent 38%,#102c410a 46%,#102c41db 65%,#10293b 78%,#091e30)}
+main.serra:before{background:linear-gradient(#122c4588,transparent 40%,#122d4114 48%,#112f43e8 65%,#10293b 78%,#091e30)}
+nav{bottom:15.6%;gap:3.1cqw;width:88%;left:6%}
+.contact{gap:2.6cqw}
+.contact a{background:#f4faffed;border:1px solid #ffffff96;font:600 3.5cqw -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.005em;height:12.6cqw;box-shadow:0 3px 12px #00172914}
+.contact svg{stroke-width:1.7}
+.support{font:italic 5.1cqw Baskerville,Georgia,serif;letter-spacing:.005em;border:0;padding:1cqw 0 0}
+.support span{font-size:4.4cqw;margin-left:1cqw}
+.site{font:400 4.45cqw -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.012em;color:#edf6ff;padding:.5cqw 0 1cqw}
+footer{border:0;height:13%;padding-top:2.7cqw;gap:6cqw}
+footer small{top:1cqw;display:flex;width:94%;align-items:center;gap:4cqw;font:500 2.35cqw Arial;letter-spacing:.23em;color:#bfd1de}
+footer small:before,footer small:after{content:"";flex:1;height:1px;background:#d5eaff38}
+footer a{opacity:.86}
+a:focus-visible{outline:2px solid white;outline-offset:3px}
+@media(max-width:500px){main{min-height:168vw}}
+#dias{margin-left:2.5cqw}
+.ds{position:absolute;bottom:2.3%;left:5%;width:11.5cqw;height:12cqw;display:flex;align-items:center;justify-content:center;color:white;font:800 6cqw/1 Impact,"Arial Narrow",sans-serif;letter-spacing:-.04em;transform:scaleX(.85)}
+.ds:after{content:"";height:4cqw;width:.55cqw;background:#b9d8ef;transform:skew(-15deg);margin-left:1.2cqw}
+.ds{top:2.6%;bottom:auto;left:7%;height:8cqw;justify-content:flex-start;transform-origin:left}
+.praia .ds{left:50%;transform:translateX(-50%) scaleX(.85);transform-origin:center;justify-content:center;color:#102d42}
+.praia .ds:after{background:#426780}
+.praia header{top:8%}
+.serra .ds{left:8%}
+.serra header{top:8.4%}
+main{box-shadow:inset 0 0 0 1px #ffffff26}
+.ds{font-size:7cqw;top:3%;letter-spacing:-.025em}
+.ds:after{height:4.7cqw}
+.praia header,.serra header{top:9.1%}
+h1{font-size:13.7cqw;line-height:1.04;letter-spacing:-.042em;margin-bottom:2.6cqw}
+.serra h1{font-size:16cqw;line-height:.91;margin-bottom:3.8cqw}
+header small{display:flex;align-items:center;font:600 2.75cqw/1.3 -apple-system,Arial,sans-serif;letter-spacing:.14em}
+.praia small{justify-content:center}
+#dias{font:italic 4.05cqw/1.15 Baskerville,Georgia,serif;text-transform:lowercase;letter-spacing:0;margin-left:3cqw}
+nav{bottom:16%;gap:2.9cqw}
+.contact{gap:0;background:#f5faffed;border-radius:12cqw;box-shadow:0 4px 18px #00172920;align-items:center;position:relative}
+.contact:after{content:"";position:absolute;left:48%;height:40%;width:1px;background:#21486733}
+.contact a{font-size:3.6cqw;background:none;box-shadow:none;border:0;height:14cqw;flex:48%;gap:1.8cqw}
+.contact a:last-child{flex:52%}
+.contact a:hover{background:#ffffffb0;opacity:1}
+.contact svg{width:5.5cqw;stroke-width:1.8}
+.support{font-size:5.65cqw;letter-spacing:.005em;padding-top:1.6cqw}
+.support span{color:#bddcf1}
+.site{letter-spacing:.022em;font-size:4.35cqw;color:#e1edf6}
+footer{gap:7cqw;padding-top:3cqw}
+footer small{font-size:2.4cqw;width:100%;letter-spacing:.21em}
+footer a{width:19.5cqw;height:6.5cqw}
+.serra .ds{left:50%;transform:translateX(-50%) scaleX(.85);transform-origin:center;justify-content:center}
+.serra header{left:7%;text-align:center}
+.serra h1{width:auto;font-size:13.7cqw;line-height:1.04;margin-bottom:2.6cqw}
+.serra h1 i{display:inline;margin:0}
+.serra header small{justify-content:center}
+header .timer{width:4.3cqw;height:4.3cqw;margin:0 1cqw 0 3cqw;stroke-linecap:round;stroke-width:1.8}
+#dias{margin-left:0}
+header small{flex-direction:column;gap:1cqw}
+.countdown{display:flex;align-items:center;gap:1.2cqw}
+header .timer{margin:0}
+.praia header,.serra header{top:8%}
+.praia h1,.serra h1{margin-bottom:1.8cqw}
+#dias{font:400 3.85cqw/1.25 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;text-transform:none;letter-spacing:.015em}
+#dias strong{font-weight:650;font-variant-numeric:tabular-nums}
+.countdown{gap:1.5cqw}
+.support{font-size:6.65cqw;padding-top:.8cqw}
+.support span{font-size:5cqw}
+.site{font-size:5.15cqw;letter-spacing:.005em;padding-bottom:.6cqw}
+nav{gap:2.45cqw}

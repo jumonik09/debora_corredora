@@ -2,6 +2,17 @@
   function iniciar() {
     const root = document.getElementById('ds-patrocinio');
     if (!root || root.dataset.iniciado) return;
+
+(() => {
+ const foto=document.querySelector('#ds-patrocinio .ds-paisagem');
+ foto.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')foto.classList.add('sobre')});
+ foto.addEventListener('pointerleave',()=>foto.classList.remove('sobre'));
+ foto.addEventListener('click',e=>{
+   if(e.pointerType==='mouse')return;
+   foto.setAttribute('aria-pressed',String(foto.getAttribute('aria-pressed')!=='true'));
+ });
+})();
+
     const dias = root.querySelector('#ds-dias');
     if (dias) {
       const etapa = root.querySelector('#ds-etapa');

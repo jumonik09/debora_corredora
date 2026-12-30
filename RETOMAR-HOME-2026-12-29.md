@@ -1,6 +1,10 @@
 # Retomada da Home da Débora — 29/12/2026
 
-Pausa após a prova 33, Maratona Oficial de Belo Horizonte. A próxima na sequência é a 32, Circuito de Corridas de Santana do Riacho. Confirmar os próximos ajustes com o usuário.
+Quem está trabalhando neste projeto é a Juliana. Ela chama a assistente de Chay. Ao retomar, use o nome Juliana e mantenha esta informação nas próximas notas de retomada.
+
+Atualização mais recente — 45 provas conferidas. 31 Bela Vista Mall, 32 Supermercados BH, 33 WTR Nova Lima (foto wtr-nova-lima-2026-podio.jpg só na prévia, falta URL), 34 Santana do Riacho (21 km e foto original do pódio no WordPress). Prévia em wordpress/PREVIA-HOME-TEXTOS.html#bela-vista-mall-2026. HTML e CSS atualizados localmente. Confirmar divergências da 31 antes de publicar. Usamos 22/03/2026 do regulamento em vez de 23/06/2026 e mantivemos 6 km informados pela Juliana (regulamento previa cerca de 7 km).
+
+Histórico anterior à renumeração (números antigos)
 
 - Prévia atual em wordpress/PREVIA-HOME-TEXTOS.html#maratona-bh-2026
 - Códigos para publicar em wordpress/HOME-V2-COMPLETA.html. Atualizar HTML, CSS e JavaScript da Home. Publicação ainda não confirmada. As imagens de 33 a 42 já usam links do WordPress.

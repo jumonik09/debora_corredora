@@ -1,0 +1,26 @@
+body.page-id-120 {margin:0;background:#e7edf2}
+body.page-id-120 .wp-site-blocks > .wp-block-template-part,
+body.page-id-120 .wp-block-post-title {display:none!important}
+body.page-id-120 :is(.wp-site-blocks,.wp-site-blocks > main,.wp-site-blocks > main > .wp-block-group,.wp-block-post-content) {
+ padding:0!important;margin:0!important;width:100%!important;max-width:none!important;min-height:0!important
+}
+#ds-cartao-serra {
+ box-sizing:border-box;width:100%;max-width:none!important;margin:0!important;
+ min-height:100vh;min-height:100svh;padding:16px;grid-template-columns:minmax(0,1fr);
+ font:14px/1.2 Arial,sans-serif;letter-spacing:normal;text-align:left
+}
+#ds-cartao-serra main.serra {
+ width:min(100%,450px,max(320px,calc(56.25svh - 18px)));
+ height:auto;min-height:0;max-height:none;aspect-ratio:9/16;
+ box-shadow:0 14px 48px #102c411c
+}
+#ds-cartao-serra .serra header{color:white}
+#ds-cartao-serra .serra h1{color:inherit;margin-top:0;text-transform:none;font-weight:400}
+#ds-cartao-serra .serra video{max-width:none;display:block}
+#ds-cartao-serra .serra a{text-decoration:none}
+#ds-cartao-serra .serra .contact a{white-space:nowrap}
+#ds-cartao-serra .serra footer img{margin:0;display:block;height:auto}
+@media(max-width:540px) and (orientation:portrait){
+ #ds-cartao-serra {padding:0}
+ #ds-cartao-serra main.serra{width:100%;height:100svh;min-height:163vw;max-height:216vw;border-radius:clamp(20px,7vw,34px)}
+}

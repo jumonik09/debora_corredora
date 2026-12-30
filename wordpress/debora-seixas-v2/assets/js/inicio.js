@@ -53,8 +53,12 @@
     certificate.closest('li').querySelector('[data-view-certificate]')?.addEventListener('click', () => showCertificate(false));
     viewer.addEventListener('pointermove', e => {
       if (!hover || e.pointerType !== 'mouse') return;
-      const inside = box => e.clientX >= box.left && e.clientX <= box.right && e.clientY >= box.top && e.clientY <= box.bottom;
-      if (!inside(origin) && !inside(viewer.getBoundingClientRect())) dismiss();
+      const inside = box => {
+        if (e.clientX > box.right || box.left > e.clientX) return false;
+        return e.clientY >= box.top && box.bottom >= e.clientY;
+      };
+      if (inside(origin) || inside(viewer.getBoundingClientRect())) return;
+      dismiss();
     });
     viewer.addEventListener('click', e => { if (e.target === viewer) dismiss(); });
     viewer.addEventListener('cancel', e => { e.preventDefault(); dismiss(); });

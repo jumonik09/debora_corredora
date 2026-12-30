@@ -1917,8 +1917,8 @@ dialog {
 .award-2026 a {color:#70521d; text-decoration:underline; text-underline-offset:4px; font-size:14px; font-weight:700}
 
 .tone-filters {position:absolute}
-.race-photo[data-prova="41"] { --photo-ratio: 2784 / 4176; }
-.race-photo[data-prova="32"] { --photo-ratio: 1600 / 2400; }
+.race-photo[data-prova="43"] { --photo-ratio: 2784 / 4176; }
+.race-photo[data-prova="34"] { --photo-ratio: 1280 / 853; }
 .race-photo[data-prova="26"] { --photo-ratio: 1933 / 2900; }
 .race-photo[data-prova="23"] { --photo-ratio: 2000 / 3000; }
 .race-photo[data-prova="19"] { --photo-ratio: 1367 / 2048; }
@@ -2051,4 +2051,27 @@ body:has(.hero#inicio) .site-footer {margin-top:clamp(18px,3vw,42px)}
   body:has(.hero#inicio) .site-footer .footer-bottom :is(small,a) {
     display:block;text-align:center;line-height:1.55;
   }
+}
+
+#agenda{
+  position:relative;
+  background-color:#f6f6f3;
+  background-image:linear-gradient(90deg,#faf9f6f7 0%,#faf9f6e8 32%,#faf9f6a8 43%,#faf9f662 50%,#f3f6f7bd 69%,#eef3f6d9 100%),url("https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/la-mision-serra-fina-atleta.jpg");
+  background-position:center,0% 52%;
+  background-size:cover,139% auto;
+  background-repeat:no-repeat;
+  padding-block:clamp(60px,6vw,100px);
+}
+#agenda .next-race-title{font-size:clamp(38px,4vw,66px);line-height:1.07}
+#agenda p{font-size:clamp(15px,1.15vw,18px);line-height:1.6;color:#324252;max-width:42ch}
+#agenda .next-race-sponsor{margin-block:14px 22px}
+#agenda .race-ticket{box-shadow:0 13px 36px #102f431c;border-radius:18px}
+#agenda .credito-foto{position:absolute;right:5%;bottom:14px;font:italic 13px Georgia,serif;color:#30475b;text-decoration:none}
+#agenda .credito-foto:is(:hover,:focus-visible){text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){
+ #agenda{padding-block:42px 55px;gap:32px;background-image:linear-gradient(105deg,#faf9f6fa 0%,#faf9f6eb 52%,#faf9f666 77%,#f1f5f6c7),url("https://deboraseixasrunning.com.br/wp-content/uploads/2026/12/la-mision-serra-fina-atleta.jpg");background-size:cover,auto 100%;background-position:center,7% center}
+ #agenda .next-race-title{font-size:clamp(30px,8.6vw,48px)}
+ #agenda .race-ticket{max-width:560px;justify-self:center}
+ #agenda .button{max-width:100%;padding-inline:16px}
+ #agenda .credito-foto{background:#faf9f6df;padding:4px 10px;border-radius:8px}
 }
